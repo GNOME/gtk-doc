@@ -5,8 +5,8 @@
 #
 msgid ""
 msgstr "Project-Id-Version: gtk-doc master\n"
-"POT-Creation-Date: 2026-11-10 16:56+0000\n"
-"PO-Revision-Date: 2026-11-14 11:35+0000\n"
+"POT-Creation-Date: 2026-12-01 12:41+0000\n"
+"PO-Revision-Date: 2026-12-12 11:35+0000\n"
 "Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
 "Language: eu\n"
@@ -527,7 +527,7 @@ msgid ""
 "to integrate GTK-Doc with <link linkend=\"settingup_autotools\">Autotools</"
 "link>, <link linkend=\"settingup_cmake\">CMake</link>, and <link "
 "linkend=\"settingup_plain_makefiles\">plain Makefiles</link>."
-msgstr ""
+msgstr "Eraikuintza-sistema zure dokumentazioa GTK-Doc tresnak erabiliz eraikitzeko doitzea. Eraikuntza-sistema anitz onartzen dira, eskuliburu honetan GTK-Doc honako hauekin nola integratu erakusten dugu: <link linkend=\"settingup_autotools\">Autotools</link>, <link linkend=\"settingup_cmake\">CMake</link> eta <link linkend=\"settingup_plain_makefiles\">Makefile soilak</link>."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:459
@@ -543,12 +543,12 @@ msgid ""
 "The following sections assume we work on a project called <code>meep</code>. "
 "This project contains two packages (or modules), a library called "
 "<code>libmeep</code> and an end-user app called <code>meeper</code>."
-msgstr ""
+msgstr "Hurrengo ataletan, <code>meep</code> deitu diogun proiektu batean lanean ari garela suposatuko dugu. Proiektu horrek bi pakete (modulu), <code>libmeep</code> deritzon liburutegi bat eta <code>meeper</code> deritzon aplikazio bat ditu."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:476
 msgid "Setting up a skeleton documentation"
-msgstr "Dokumentuazioaren muina konfiguratzea"
+msgstr "Dokumentazioaren muina konfiguratzea"
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:478
@@ -629,7 +629,7 @@ msgid ""
 "<filename>configure</filename> script. If an <filename>autogen.sh</filename> "
 "script is present, adjust it to check for GTK-Doc and add a call to "
 "<application>gtkdocize</application>."
-msgstr "Ziurtatu <application>gtkdocize</application> aplikazioa behin exekutatzen dela <filename>configure</filename> script-aren aurretik. <filename>autogen.sh</filename> script bat badago, doitu hura GTK-Doc bilatu dezan eta gehitu <application>gtkdocize</application> aplikazioaren dei bat."
+msgstr "Ziurtatu <application>gtkdocize</application> aplikazioa behin exekutatzen dela <filename>configure</filename> scriptaren aurretik. <filename>autogen.sh</filename> script bat badago, doitu hura GTK-Doc bilatu dezan eta gehitu <application>gtkdocize</application> aplikazioaren dei bat."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:543
@@ -647,7 +647,7 @@ msgid ""
 "<filename>configure.ac</filename> to enable GTK-Doc in your build system to "
 "allow configuration of GTK-Doc via the generated <filename>configure</"
 "filename> script."
-msgstr "Gehitu beharrezkoak diren <application>autoconf</application> makroak <filename>configure.ac</filename> fitxategiari, zure eraikuntza-sisteman GTK-Doc gaitzeko eta GTK-Doc sortutako <filename>configure</filename> script-aren bidez konfiguratu ahal izan dadin."
+msgstr "Gehitu beharrezkoak diren <application>autoconf</application> makroak <filename>configure.ac</filename> fitxategiari, zure eraikuntza-sisteman GTK-Doc gaitzeko eta GTK-Doc sortutako <filename>configure</filename> scriptaren bidez konfiguratu ahal izan dadin."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:558
@@ -672,7 +672,7 @@ msgid ""
 "way up to <filename>configure.ac</filename> and <filename>autogen.sh</"
 "filename>. Then we show how enable Gtk-Doc in the build system and how to "
 "build the documentation."
-msgstr ""
+msgstr "Hurrengo ataletan, goiko urratsak alderantzizko ordenan burutuko ditugu. Hasteko, abiarazi <application>automake</application> scriptak eta jarraitu <filename>configure.ac</filename> eta <filename>autogen.sh</filename> tresnetara iritsi arte. Ondoren, Gtk-Doc eraikuntza-sisteman nola gaitu eta dokumentazioa nola eraiki erakutsiko dugu."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:583
@@ -700,7 +700,7 @@ msgid ""
 "filename>. For <filename>docs/reference/libmeep/Makefile.am</filename> you "
 "will need to add the entry <filename>docs/reference/libmeep/Makefile</"
 "filename> to <function>AC_CONFIG_FILES</function>."
-msgstr ""
+msgstr "Ez ahaztu <filename>Makefile.am</filename> bakoitza <filename>configure.ac</filename> fitxategiko <function>AC_CONFIG_FILES</function> makroan gehitzea. <filename>docs/reference/libmeep/Makefile.am</filename> fitxategietarako, <filename>docs/reference/libmeep/Makefile</filename> sarrera gehitu beharko duzu <function>AC_CONFIG_FILES</function> funtzioan."
 
 #. (itstool) path: example/title
 #: C/index.docbook:610
@@ -784,7 +784,7 @@ msgid ""
 "include when scanning for API documentation, which are not found under "
 "<code>DOC_SOURCE_DIR</code> (e.g. <code> EXTRA_HFILES=$(top_srcdir}/contrib/"
 "extra.h</code>)."
-msgstr ""
+msgstr "<option>EXTRA_HFILES</option> bidez, API dokumentazioa eskaneatzean gehitu behar diren goiburu-fitxategi gehigarriak zehazten dira. Fitxategi horiek (adibidez <code> EXTRA_HFILES=$(top_srcdir}/contrib/extra.h</code>) ez daude <code>DOC_SOURCE_DIR</code> barruan."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:695
@@ -819,7 +819,7 @@ msgid ""
 "<option>expand_content_files</option> allows to specify files where "
 "<emphasis>gtk-doc abbreviations</emphasis> such as <code>#GtkWidget</code> "
 "are expanded (e.g. <code> expand_content_files=running.xml</code>)."
-msgstr ""
+msgstr "<option>expand_content_files</option> aukerarekin, <code>#GtkWidget</code> moduko <emphasis>gtk-doc laburdurak</emphasis> non hedatzen diren zehaztu daiteke (adibidez <code> expand_content_files=running.xml</code>)."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:647
@@ -842,7 +842,7 @@ msgid ""
 "to your <filename>configure.ac</filename> script. This registers several "
 "configure options to enable GTK-Doc and allows you to set default arguments "
 "for <application>gtkdocize</application>."
-msgstr ""
+msgstr "Oso erraza da <application>autoconf</application> aplikazioarekin integratzea, urrats bakar bat da beharrezkoa eta beste bat hautazkoa (baina gomendatua). Lehen urrats gisa, gehitu <function>GTK_DOC_CHECK</function> makroa zure <filename>configure.ac</filename> scriptean. Horrela, zenbait konfigurazio-aukera erregistratuko dira GTK-Doc gaitzeko, eta <application>gtkdocize</application> aplikaziorako argumentu lehenetsiak ezarriko dira."
 
 #. (itstool) path: warning/simpara
 #: C/index.docbook:758
@@ -983,7 +983,7 @@ msgid ""
 "control system (such as git or svn). GTK-Doc comes with a script called "
 "<application>gtkdocize</application> which can be used to copy the necessary "
 "files needed by Gtk-Doc to the source directory."
-msgstr ""
+msgstr "Proiektu gehienek <filename>autogen.sh</filename> script bat dute eraikuntza-azpiegitura konfiguratzeko proiektua bertsioen kontrol-sistema batetik (adibidez,git edo svn sistema batetik) erauzi denean. GTK-Doc utilitateak <application>gtkdocize</application> deritzon script bat du, behar dituen fitxategiak iturburu-direktoriora idazteko erabili daitekeena."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:850
@@ -993,7 +993,7 @@ msgstr "autoreconf, autoheader, automake edo autoconf aurretik exekutatu beharko
 #. (itstool) path: example/title
 #: C/index.docbook:855
 msgid "Running gtkdocize from autogen.sh"
-msgstr "gtkdocize exekutatzea autogen.sh script-etik"
+msgstr "gtkdocize exekutatzea autogen.sh scriptetik"
 
 #. (itstool) path: example/programlisting
 #: C/index.docbook:856
@@ -1008,7 +1008,7 @@ msgstr ""
 #. (itstool) path: example/title
 #: C/index.docbook:864
 msgid "Conditionally run gtkdocize from autogen.sh"
-msgstr "Exekutatu gtkdocize baldintzapean autogen.sh script-etik"
+msgstr "Exekutatu gtkdocize baldintzapean autogen.sh scriptetik"
 
 #. (itstool) path: example/programlisting
 #: C/index.docbook:865
@@ -1046,7 +1046,7 @@ msgid ""
 "<function>GTK_DOC_CHECK</function> macro can be used to pass extra arguments "
 "to the <application>gtkdocize</application> script. the 2nd parameter in the "
 "<function>GTK_DOC_CHECK</function> macro."
-msgstr ""
+msgstr "<application>gtkdocize</application> aplikazioak zure <filename>configure.ac</filename> scripta begiratzen du <function>GTK_DOC_CHECK</function> makroa bilatzeko. <function>GTK_DOC_CHECK</function> makroa <application>gtkdocize</application> scriptari argumentu gehigarriak pasatzeko erabili daiteke. <function>GTK_DOC_CHECK</function> makroaren bigarren parametroa."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:891
@@ -1055,7 +1055,7 @@ msgid ""
 "<application>gtkdocize</application> via the <function>GTKDOCIZE_FLAGS</"
 "function> environment variable, or by directly specifying them to "
 "<application>gtkdocize</application> in <filename>autogen.sh</filename>."
-msgstr ""
+msgstr "<application>gtkdocize</application> aplikazioari argumentu gehigarriak pasatzeko beste modu bat <function>GTKDOCIZE_FLAGS</function> ingurumen-aldagaia erabiltzea edo zuzenean <application>gtkdocize</application> aplikazioko <filename>autogen.sh</filename> fitxategian zehaztea da."
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:902
@@ -1113,7 +1113,7 @@ msgstr ""
 #. (itstool) path: sect1/title
 #: C/index.docbook:943
 msgid "Integration with CMake build systems"
-msgstr "Integrazioa CMake eraikitze-sisemarekin"
+msgstr "Integrazioa CMake eraikitze-sistemarekin"
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:945
@@ -1152,6 +1152,24 @@ msgid ""
 "install(DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/libmeep/html\n"
 "        DESTINATION ${CMAKE_INSTALL_DOCDIR})\n"
 msgstr ""
+"\n"
+"find_package(GtkDoc 1.25 REQUIRED)\n"
+"\n"
+"# Sortu doc-libmeep helburua.\n"
+"gtk_doc_add_module(\n"
+"   libmeep ${CMAKE_SOURCE_DIR}/libmeep\n"
+"      XML meep-docs.xml\n"
+"      LIBRARIES libmeep\n"
+")\n"
+"\n"
+"# Eraiki doc-libmeep helburu lehenetsiaren parte gisa. Hori gabe, esplizituki\n"
+"# exekutatu beharko duzu`make doc-libmeep` edo antzeko zerbait dokumentuak eraikitzeko.\n"
+"add_custom_target(documentation ALL DEPENDS doc-libmeep)\n"
+"\n"
+"# Instalatu dokumentuak. (CMAKE_INSTALL_DOCDIR aldagaia ondo ezartzeko,\n"
+"# GNUInstallDirs CMake modulua erabiltzen ari zarela suposatzen du honek).\n"
+"install(DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/libmeep/html\n"
+"        DESTINATION ${CMAKE_INSTALL_DOCDIR})\n"
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:953
@@ -1271,7 +1289,7 @@ msgid ""
 "The GTK-Doc scanner can handle the majority of C headers fine. In the case "
 "of receiving warnings from the scanner that look like a special case, one "
 "can hint GTK-Doc to skip over them. <_:example-1/>"
-msgstr ""
+msgstr "GTK-Doc eskanerrak C goiburu gehienak ongi maneiatu ditzake. Eskanerretik abisuak jasotzen badira eta kasu berezien itxura badute, haiek saltatzeko adierazi daiteke. <_:example-1/>"
 
 #. (itstool) path: note/title
 #: C/index.docbook:1054
@@ -1319,7 +1337,7 @@ msgid ""
 "The 'identifier' is one line with the name of the item the comment is "
 "related to. The syntax differs a little depending on the item. (TODO add "
 "table showing identifiers)"
-msgstr ""
+msgstr "'identifikatzailea' iruzkinarekin erlazioa duen elementuaren izena duen lerro bat da. Sintaxia desberdina izan daiteke elementuaren arabera. (EGITEKOA gehitu taula identifikatzaileak erakusteko)"
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:1086
@@ -1399,7 +1417,7 @@ msgid ""
 "the document. Writing the correct markup for a link can be tedious though. "
 "GTK-Doc comes to help by providing several useful abbreviations. "
 "<_:itemizedlist-1/>"
-msgstr ""
+msgstr "Hipertestuak badu abantaila bat testu soilaren aurrean: estekak eduki daitezke dokumentuan. Kontuan izan esteken marka zuzenak idaztea neketsua izan daitekeela. GTK-Doc aplikazioak laguntza emango dizu horretan, hainbat laburdura erabilgarri baititu horretarako. <_:itemizedlist-1/>"
 
 #. (itstool) path: tip/para
 #: C/index.docbook:1165
@@ -1409,7 +1427,7 @@ msgid ""
 "entities \"&amp;lt;\", \"&amp;gt;\", \"&amp;lpar;\", \"&amp;rpar;\", "
 "\"&amp;commat;\", \"&amp;percnt;\" and \"&amp;num;\" respectively or escape "
 "them with a backslash '\\'."
-msgstr ""
+msgstr "Zure dokumentazioan '&lt;', '&gt;', '()', '@', '%' edo '#' karaktere bereziak erabili behar badituzu GTK-Doc aplikazioak haiek aldatu gabe, erabili \"&amp;lt;\", \"&amp;gt;\", \"&amp;lpar;\", \"&amp;rpar;\", \"&amp;commat;\", \"&amp;percnt;\" eta \"&amp;num;\" XML entitateak, hurrenez hurren, edo haiei ihes egin '\\' (alderantzizko barra) erabiliz."
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:1174
@@ -1420,7 +1438,7 @@ msgid ""
 "daringfireball.net/projects/markdown/\">Markdown</ulink>. On older GTK-Doc "
 "versions any documentation that includes Markdown will be rendered as is. "
 "For example, list items will appear as lines starting with a dash."
-msgstr ""
+msgstr "DocBook formatuan estekak soilik ez, beste hainbat gauza ere sortu daitezke. Zerrendak, adibideak, goiburuak eta irudiak ere izan daitezke. Bertsioa 1.20 edo berriagoa bada, modu hobetsia  oinarrizko testu-formatuaren sintaxiaren azpimultzo bat erabiltzea da. Azpimultzo horri <ulink url=\"http://daringfireball.net/projects/markdown/\">Markdown</ulink> (markaketa) deritzo. GTK-Doc bertsio zaharragoetan, Markdown duen edozein dokumentazio bere horretan errendatuko da. Adibidez, zerrenda-elementuak marratxoa aurretik duten lerro gisa agertuko dira."
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:1185
@@ -1485,6 +1503,41 @@ msgid ""
 " * ]|\n"
 " */\n"
 msgstr ""
+"\n"
+"/**\n"
+" * identifikatzailea:\n"
+" *\n"
+" * dokumentazio-paragrafoa...\n"
+" *\n"
+" * # Azpigoiburua #\n"
+" *\n"
+" * ## Bigarren azpigoiburua\n"
+" *\n"
+" * # Esteka-aingura bat duen azpigoiburua # {#bigarren-goiburua}\n"
+" *\n"
+" * dokumentazio gehiago:\n"
+" *\n"
+" * - 1. zerrenda-elementua\n"
+" *\n"
+" *   Paragrafoa zerrenda-elementuaren barruan.\n"
+" *\n"
+" * - 2. zerrenda-elementua\n"
+" *\n"
+" * 1. zenbakidun zerrenda-elementua\n"
+" *\n"
+" * 2. zenbakidun beste zerrenda-elementu bat\n"
+" *\n"
+" * Beste paragrafo bat. [Esteka bat GNOMEren webgunera joateko](http://www.gnome.org/)\n"
+" *\n"
+" * ![txertatutako irudi bat](marrazketa-emaitza.png)\n"
+" *\n"
+" * [Esteka goiko goiburura][bigarren-goiburua]\n"
+" *\n"
+" * C lengoaiaren adibide bat:\n"
+" * |[&lt;!-- language=\"C\" --&gt;\n"
+" * GtkWidget *label = gtk_label_new (\"Ederra!\");\n"
+" * ]|\n"
+" */\n"
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:1240
@@ -1492,7 +1545,7 @@ msgid ""
 "More examples of what markdown tags are supported can be found in the <ulink "
 "url=\"https://wiki.gnome.org/Projects/GTK/DocumentationSyntax/Markdown\">GTK "
 "Documentation Markdown Syntax Reference</ulink>."
-msgstr ""
+msgstr "Zein Markdown etiketak onartzen diren jakiteko, begiratu <ulink url=\"https://wiki.gnome.org/Projects/GTK/DocumentationSyntax/Markdown\">GTK dokumentazioaren Markdown sintaxiaren erreferentzia</ulink>."
 
 #. (itstool) path: tip/para
 #: C/index.docbook:1246
@@ -1543,6 +1596,19 @@ msgid ""
 " * The application class handles ...\n"
 " */\n"
 msgstr ""
+"\n"
+"/**\n"
+" * SECTION:meepapp\n"
+" * @short_description: aplikazio-klasea\n"
+" * @title: Meep aplikazioa\n"
+" * @section_id:\n"
+" * @see_also: #MeepSettings\n"
+" * @stability: Egonkorra\n"
+" * @include: meep/app.h\n"
+" * @image: application.png\n"
+" *\n"
+" * Aplikazio-klaseak maneiatzen du ...\n"
+" */\n"
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:1291
@@ -1580,7 +1646,7 @@ msgstr "@title"
 msgid ""
 "The section title defaults to &lt;name&gt; from the SECTION declaration. It "
 "can be overridden with the @title field."
-msgstr ""
+msgstr "Tituluaren atalak SECTION deklarazioko &lt;name&gt;  izena hartzen du modu lehenetsian. Indargabetzeko, erabili @title eremua."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:1320
@@ -1593,7 +1659,7 @@ msgid ""
 "Overrides the use of title as a section identifier. For GObjects the "
 "&lt;title&gt; is used as a section_id and for other sections it is "
 "&lt;MODULE&gt;-&lt;title&gt;."
-msgstr ""
+msgstr "Titulua atalaren identifikatzaile gisa erabiltzea indargabetzen du. GObjects objektuen kasuan, &lt;title&gt; erabiltzen da section_id gisa, eta beste ataletan &lt;MODULE&gt;-&lt;title&gt; da."
 
 #. (itstool) path: varlistentry/term
 #: C/index.docbook:1330
@@ -1619,7 +1685,7 @@ msgid ""
 "the one in which the interface was introduced, and within the same major "
 "release). Even at a major release, incompatible changes are expected to be "
 "rare, and to have strong justifications."
-msgstr ""
+msgstr "Egonkorra - Interfaze egonkor baten xedea da ausazko hirugarrenek interfaze horrekin aplikazioak garatu ahal ditzaten eta argitaratu ditzaten gaitzea, produktuaren bigarren mailako bertsioetan (interfazea sartu ondorengoetan) ere funtzionatuko dutela bermatuz. Bertsio nagusietan ere, ez da ohikoa bateraezinak diren aldaketak egotea, eta horiek gertatzen direnean, justifikazioak funtsezkoak dira."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1357
@@ -1629,7 +1695,7 @@ msgid ""
 "changing technology, or to provide an interim solution to a problem where a "
 "more general solution is anticipated. No claims are made about either source "
 "or binary compatibility from one minor release to the next."
-msgstr ""
+msgstr "Desegonkorra - Interfaze desegonkorrak esperimentalak edo trantsiziozkoak dira. Kanpoko garatzaileei azkar aldatzen ari diren teknologiak erabiltzeko aukera emateko sortzen dira, edo arazo bati behin-behineko konponbide bat emateko, geroago konponbide egonkorragoa izango bitartean. Ez iturburuak ez bitarrek ez dute bateragarritasuna bermatuko bertsio txiki batetik hurrengora."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:1369
@@ -2042,7 +2108,7 @@ msgid ""
 "Use <code>/*&lt; private &gt;*/</code> before the private struct fields you "
 "want to hide. Use <code>/*&lt; public &gt;*/</code> for the reverse "
 "behaviour."
-msgstr ""
+msgstr "Erabili <code>/*&lt; private &gt;*/</code> ezkutatu nahi dituzun struct eremu pribatuen aurretik. Erabili <code>/*&lt; public &gt;*/</code> aurkako jokabiderako."
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:1698
@@ -2089,6 +2155,20 @@ msgid ""
 "  SOMETHING_COUNT\n"
 "} Something;\n"
 msgstr ""
+"\n"
+"/**\n"
+" * Zerbait:\n"
+" * @GAUZA_FOO: gauza foo\n"
+" * @GAUZA_BAR: gauza bar\n"
+" *\n"
+" * Enumeratu gauzarako erabilitako balioak, gauza zehazteko.\n"
+" */\n"
+"typedef enum {\n"
+"  GAUZA_FOO,\n"
+"  GAUZA_BAR,\n"
+"  /*&lt; private &gt;*/\n"
+"  GAUZA_COUNT\n"
+"} Zerbait;\n"
 
 #. (itstool) path: sect2/para
 #: C/index.docbook:1735
@@ -2096,7 +2176,7 @@ msgid ""
 "Use <code>/*&lt; private &gt;*/</code> before the private enum values you "
 "want to hide. Use <code>/*&lt; public &gt;*/</code> for the reverse "
 "behaviour."
-msgstr ""
+msgstr "Erabili <code>/*&lt; private &gt;*/</code> ezkutatu nahi dituzun enum balio pribatuen aurretik. Erabili <code>/*&lt; public &gt;*/</code> aurkako jokabiderako."
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:1746
@@ -2874,7 +2954,7 @@ msgstr "GTK-Doc 1.9"
 msgid ""
 "When using xml instead of sgml, one can actually name the master document "
 "<filename>&lt;package&gt;-docs.xml</filename>."
-msgstr ""
+msgstr "sgml erabili ordez xml erabiltzen bada, dokumentu maisuaren izena <filename>&lt;package&gt;-docs.xml</filename> izan daiteke."
 
 #. (itstool) path: sect1/para
 #: C/index.docbook:2320
@@ -2954,7 +3034,7 @@ msgid ""
 "This version includes a new tool called gtkdoc-check. This tool can run a "
 "set of sanity checks on your documentation. It is enabled by adding these "
 "lines to the end of <filename>Makefile.am</filename>. <_:example-1/>"
-msgstr ""
+msgstr "Bertsio honek  gtkdoc-check deritzon tresna berri bat du. Tresna horrek zure dokumentazioaren osasuna egiaztatu dezake. Hori gaitzeko, gehitu honako lerroak <filename>Makefile.am</filename> fitxategiaren amaieran. <_:example-1/>"
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:2376
@@ -3098,6 +3178,14 @@ msgid ""
 "AC_PATH_PROG([XSLTPROC], [xsltproc])\n"
 "AM_CONDITIONAL(ENABLE_MAN, test x$enable_man != xno)\n"
 msgstr ""
+"\n"
+"AC_ARG_ENABLE(man,\n"
+"              [AC_HELP_STRING([--enable-man],\n"
+"                              [birsortu man orriak Docbook-etik [default=no]])],enable_man=yes,\n"
+"              enable_man=no)\n"
+"\n"
+"AC_PATH_PROG([XSLTPROC], [xsltproc])\n"
+"AM_CONDITIONAL(ENABLE_MAN, test x$enable_man != xno)\n"
 
 #. (itstool) path: sect2/title
 #: C/index.docbook:2473
@@ -3280,7 +3368,7 @@ msgstr ""
 msgid ""
 "Check that <filename>xml/annotation-glossary.xml</filename> is xi:included "
 "from <filename>&lt;package&gt;-docs.{xml,sgml}</filename>."
-msgstr ""
+msgstr "Egiaztatu <filename>xml/annotation-glossary.xml</filename> fitxategia <filename>&lt;package&gt;-docs.{xml,sgml}</filename> fitxategitik txertatzen dela (xi:include)."
 
 #. (itstool) path: seglistitem/seg
 #: C/index.docbook:2588
@@ -3292,7 +3380,7 @@ msgstr "Parametroa deskribatuta dago iturburu-kodearen iruzkin-blokean, baina ez
 msgid ""
 "Check if the prototype in the header has different parameter names as in the "
 "source."
-msgstr ""
+msgstr "Egiaztatu goiburuko prototipoak eta iturburukoak parametro-izen berdinak dituzten ala ez."
 
 #. (itstool) path: seglistitem/seg
 #: C/index.docbook:2594
@@ -3334,9 +3422,729 @@ msgid ""
 msgstr ""
 
 #. (itstool) path: appendixinfo/releaseinfo
-#: C/fdl-appendix.xml:12
+#: C/index.docbook:12 C/fdl-appendix.xml:12
 msgid "Version 1.1, March 2000"
 msgstr "1.1 bertsioa, 2000ko martxoa"
+
+#. (itstool) path: appendixinfo/copyright
+#: C/index.docbook:15
+msgid "<year>2000</year><holder>Free Software Foundation, Inc.</holder>"
+msgstr "<year>2000</year><holder>Free Software Foundation, Inc.</holder>"
+
+#. (itstool) path: para/address
+#: C/index.docbook:20
+#, no-wrap
+msgid ""
+"Free Software Foundation, Inc. <street>51 Franklin Street, \n"
+"        Suite 330</street>, <city>Boston</city>, <state>MA</state>  \n"
+"        <postcode>02110-1301</postcode>  <country>USA</country>"
+msgstr ""
+"Free Software Foundation, Inc. <street>51 Franklin Street, \n"
+"        Suite 330</street>, <city>Boston</city>, <state>MA</state>  \n"
+"        <postcode>02110-1301</postcode>  <country>USA</country>"
+
+#. (itstool) path: legalnotice/para
+#: C/index.docbook:19 C/fdl-appendix.xml:19
+msgid ""
+"<_:address-1/> Everyone is permitted to copy and distribute verbatim copies "
+"of this license document, but changing it is not allowed."
+msgstr "<_:address-1/> Edonork egin eta banatu ditzake lizentzia-dokumentu honen kopia literalak, baina debekatuta dago dokumentuan aldaketak egitea."
+
+#. (itstool) path: appendix/title
+#. (itstool) path: para/quote
+#: C/index.docbook:28 C/fdl-appendix.xml:28 C/fdl-appendix.xml:642
+msgid "GNU Free Documentation License"
+msgstr "GNU Dokumentazio librearen lizentzia"
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:31 C/fdl-appendix.xml:31
+msgid "0. PREAMBLE"
+msgstr "0.  AITZINSOLASA"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:32
+msgid ""
+"The purpose of this License is to make a manual, textbook, or other written "
+"document <quote>free</quote> in the sense of freedom: to assure everyone the "
+"effective freedom to copy and redistribute it, with or without modifying it, "
+"either commercially or noncommercially. Secondarily, this License preserves "
+"for the author and publisher a way to get credit for their work, while not "
+"being considered responsible for modifications made by others."
+msgstr "Lizentzia honen xedea da eskuliburu bat, testuliburu bat edo bestelako edozein dokumentu idatzi <quote>libre</quote> egitea askatasunaren zentzuan: edonori ziurtatzea kopiatzeko eta birbanatzeko benetako askatasuna, aldatuta zein aldatu gabe, eta komertzialki zein ez-komertzialki. Bestalde, Lizentziaren bidez autoreei eta argitaratzaileei euren lana aitortzen zaie, eta ez dira beste batzuk egindako aldaketen erantzule."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:43
+msgid ""
+"This License is a kind of <quote>copyleft</quote>, which means that "
+"derivative works of the document must themselves be free in the same sense. "
+"It complements the GNU General Public License, which is a copyleft license "
+"designed for free software."
+msgstr "Lizentzia hau <quote>copyleft</quote> modukoa da, hau da, dokumentu honetatik eratorritako lan guztiek ere libreak izan behar dute zentzu berean. GNU Lizentzia Publiko Orokorra (software librearentzat diseinatutako \"copyleft\" lizentzia) osatzen du."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:50 C/fdl-appendix.xml:50
+msgid ""
+"We have designed this License in order to use it for manuals for free "
+"software, because free software needs free documentation: a free program "
+"should come with manuals providing the same freedoms that the software does. "
+"But this License is not limited to software manuals; it can be used for any "
+"textual work, regardless of subject matter or whether it is published as a "
+"printed book. We recommend this License principally for works whose purpose "
+"is instruction or reference."
+msgstr "Lizentzia hau software librearen eskuliburuentzat erabiltzeko diseinatu dugu, izan ere, software libreak dokumentazio librea behar baitu. Programa libre baten eskuliburuak software librearen askatasun berberak izan behar ditu. Baina lizentzia hau ez da software-eskuliburuentzat soilik; edozein testu-lanentzat erabil daiteke, zein gairi buruzkoa den eta liburu gisa inprimatua dagoen ala ez kontuan hartu gabe. Lizentzia hau batez ere gida edo erreferentzia izatea helburu duten lanentzat erabiltzea gomendatzen dugu."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:62 C/fdl-appendix.xml:62
+msgid "1. APPLICABILITY AND DEFINITIONS"
+msgstr "1.  APLIKAGARRITASUNA ETA DEFINIZIOAK"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:63
+msgid ""
+"This License applies to any manual or other work that contains a notice "
+"placed by the copyright holder saying it can be distributed under the terms "
+"of this License. The <quote>Document</quote>, below, refers to any such "
+"manual or work. Any member of the public is a licensee, and is addressed as "
+"<quote>you</quote>."
+msgstr "Eskuliburu edo bestelako lan bati Lizentzia honen baldintzen pean bana daitekeela adierazten duen oharra jarri baldin badio egile-eskubideen jabeak, eskuliburu edo lan horri lizentzia hau aplikatuko zaio. Hemendik aurrera Dokumentua aipatzen denean, horrelako eskuliburu edo lanei egiten die erreferentzia. Publikoko edonor da lizentziaren hartzaile, eta <quote>zu</quote> bidez adierazten da."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:72
+msgid ""
+"A <quote>Modified Version</quote> of the Document means any work containing "
+"the Document or a portion of it, either copied verbatim, or with "
+"modifications and/or translated into another language."
+msgstr "Dokumentuaren <quote>Bertsio aldatua</quote> esaten denean, Dokumentu hau osorik edo zati batean biltzen duen edozein lan adierazten da, hau da, kopia literala, aldaketak dituena edo beste hizkuntza batera itzulitakoa."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:79
+msgid ""
+"A <quote>Secondary Section</quote> is a named appendix or a front-matter "
+"section of the <link linkend=\"fdl-document\">Document</link> that deals "
+"exclusively with the relationship of the publishers or authors of the "
+"Document to the Document's overall subject (or to related matters) and "
+"contains nothing that could fall directly within that overall subject. (For "
+"example, if the Document is in part a textbook of mathematics, a Secondary "
+"Section may not explain any mathematics.) The relationship could be a matter "
+"of historical connection with the subject or with related matters, or of "
+"legal, commercial, philosophical, ethical or political position regarding "
+"them."
+msgstr "<quote>Atal sekundarioa</quote> <link linkend=\"fdl-document\">Dokumentu</link>aren eranskin izenduna edo gai nagusiaren aurreko hasierako atala da, eta Dokumentuaren argitaratzaileek edo autoreek Dokumentuaren gai nagusiarekiko (edo gai horrekin zerikusia duten gaiekiko) duten erlazioari buruzkoa da soil-soilik. Atal sekundarioan ez da agertzen zuzenean gai nagusiari dagokion ezer. (Adibidez, Dokumentua matematikako eskuliburu bat bada, Atal sekundarioak ez du matematikarik azalduko.) Gai nagusiarekin edo harekin zerikusia duten gaiekin duen harremana, konexio historikoa izan liteke, edo haien ikuspegi legal, komertzial, filosofiko, etiko edo politikoa."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:94
+msgid ""
+"The <quote>Invariant Sections</quote> are certain <link linkend=\"fdl-"
+"secondary\"> Secondary Sections</link> whose titles are designated, as being "
+"those of Invariant Sections, in the notice that says that the <link "
+"linkend=\"fdl-document\">Document</link> is released under this License."
+msgstr "<quote>Atal aldaezinak</quote> <link  linkend=\"fdl-secondary\">Atal sekundario</link> jakin batzuk dira; <link linkend=\"fdl-document\">Dokumentua</link> Lizentzia honen baldintzen pean argitaratzen dela esaten duen oharrean zehazten dira Atal aldaezinen izenburuak."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:103
+msgid ""
+"The <quote>Cover Texts</quote> are certain short passages of text that are "
+"listed, as Front-Cover Texts or Back-Cover Texts, in the notice that says "
+"that the <link linkend=\"fdl-document\">Document</link> is released under "
+"this License."
+msgstr "<quote>Azaleko testuak</quote> testu zati laburrak dira eta Aurreko azaleko testu edo Atzeko azaleko testu gisa aipatzen dira <link linkend=\"fdl-document\">Dokumentua</link> Lizentzia honen pean argitaratzen dela dioen oharrean."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:111
+msgid ""
+"A <quote>Transparent</quote> copy of the <link linkend=\"fdl-document\"> "
+"Document</link> means a machine-readable copy, represented in a format whose "
+"specification is available to the general public, whose contents can be "
+"viewed and edited directly and straightforwardly with generic text editors "
+"or (for images composed of pixels) generic paint programs or (for drawings) "
+"some widely available drawing editor, and that is suitable for input to text "
+"formatters or for automatic translation to a variety of formats suitable for "
+"input to text formatters. A copy made in an otherwise Transparent file "
+"format whose markup has been designed to thwart or discourage subsequent "
+"modification by readers is not Transparent. A copy that is not "
+"<quote>Transparent</quote> is called <quote>Opaque</quote>."
+msgstr "<link linkend=\"fdl-doument\">Dokumentu</link>aren kopia <quote>gardena</quote> makina bidez irakurtzeko moduko kopia da eta, gainera, publiko orokorrak erabiltzeko moduko formatuduna, zuzenean testu-editore arruntekin ikusi eta edita daitekeena, edo, pixeletan osatutako irudia bada, pintatzeko editore orokorrekin editatzeko modukoa edo, marrazkia bada, marrazki-editore oso erabilgarriekin editatzeko modukoa; horrez gain, testu-formateatzaileetan sargai edo input gisa erabil daitekeena, edo testu-formateatzaileek sargai gisa onartzen duten formatuetako batera automatikoki itzul daitekeena. Beste era bateko fitxategi-formatu Gardenean egindako kopia, irakurleek aldaketak egiteko eragozpenak eta trabak jartzeko diseinatutako marka-sistema duena, ez da Gardena. <quote>Gardena</quote> ez den kopiari <quote>opako</quote> deitzen zaio."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:128 C/fdl-appendix.xml:128
+msgid ""
+"Examples of suitable formats for Transparent copies include plain ASCII "
+"without markup, Texinfo input format, LaTeX input format, SGML or XML using "
+"a publicly available DTD, and standard-conforming simple HTML designed for "
+"human modification. Opaque formats include PostScript, PDF, proprietary "
+"formats that can be read and edited only by proprietary word processors, "
+"SGML or XML for which the DTD and/or processing tools are not generally "
+"available, and the machine-generated HTML produced by some word processors "
+"for output purposes only."
+msgstr "Kopia Gardenak egiteko erabil daitezkeen formatu egokien artean, honako hauek ditugu, besteak beste: markaketarik gabeko ASCII soila, Texinfo sarrera-formatua, LaTex sarrera-formatua, SGML edo XML jendeak erabiltzeko moduko DTDarekin, eta pertsonek aldatu ahal izateko diseinatutako HTML sinple eta estandarrarekiko egokitua. Formatu opakoen artean, berriz, honako hauek ditugu: PostScript, PDF, testu-prozesadore jabedunek soilik irakurri eta edita ditzaketen testu-formatu jabedunak, SGML edo XML bereziak (DTD eta/edo prozesatze-tresna erabilgarririk apenas dutenak), eta zenbait testu-prozesadorek irteerako emaitza gisa soilik makina bidez sortutako HTMLak."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:141
+msgid ""
+"The <quote>Title Page</quote> means, for a printed book, the title page "
+"itself, plus such following pages as are needed to hold, legibly, the "
+"material this License requires to appear in the title page. For works in "
+"formats which do not have any title page as such, <quote>Title Page</quote> "
+"means the text near the most prominent appearance of the work's title, "
+"preceding the beginning of the body of the text."
+msgstr "<quote>Titulu-orriak</quote> esan nahi duena zera da: inprimatutako liburu bati dagokionez, titulu-orria bera eta Lizentzia honek titulu-orrian agertzera behartzen duen materiala modu irakurgarrian biltzeko behar diren orriak. Berez titulu-orririk ez duten formatuetan egindako lanetan, <quote>Titulu-orriak</quote> esan nahi duena da, testuaren gorputza hasi aurretik, gehien nabarmenduta agertzen den lanaren tituluaren ondoan agertzen den testua."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:153 C/fdl-appendix.xml:153
+msgid "2. VERBATIM COPYING"
+msgstr "2. KOPIA LITERALAK"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:154
+msgid ""
+"You may copy and distribute the <link linkend=\"fdl-document\">Document</"
+"link> in any medium, either commercially or noncommercially, provided that "
+"this License, the copyright notices, and the license notice saying this "
+"License applies to the Document are reproduced in all copies, and that you "
+"add no other conditions whatsoever to those of this License. You may not use "
+"technical measures to obstruct or control the reading or further copying of "
+"the copies you make or distribute. However, you may accept compensation in "
+"exchange for copies. If you distribute a large enough number of copies you "
+"must also follow the conditions in <link linkend=\"fdl-section3\">section 3</"
+"link>."
+msgstr "<link linkend=\"fdl-document\">Dokumentua</link> edozein euskarritan kopiatu eta banatu dezakezu, komertzialki zein ez-komertzialki, baldin eta Lizentzia hau, copyright-oharrak eta Dokumentuari lizentzia hau aplikatzen zaiola adierazten duen lizentzia-oharra jartzen bazaie kopia guztiei, eta Lizentzia honi beste inolako baldintzarik gehitzen ez badiozu. Egiten edo banatzen dituzun kopietan ezin da erabili irakurketa edo kopiak egitea eragozten edo kontrolatzen duen inolako baliabide teknikorik. Nolanahi ere, kopiak egitearen truke ordaina jasotzea onartzen da. Kopia asko banatzen baduzu (hurrengo atalean zehazten da kopurua), <link linkend=\"fdl-section3\">3. ataleko</link> baldintzak ere bete behar dituzu."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:169 C/fdl-appendix.xml:169
+msgid ""
+"You may also lend copies, under the same conditions stated above, and you "
+"may publicly display copies."
+msgstr "Goian azaldutako baldintza berdinen pean kopiak mailegutan ere utz ditzakezu, eta kopiak jendaurrean erakutsi ere bai."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:176 C/fdl-appendix.xml:176
+msgid "3. COPYING IN QUANTITY"
+msgstr "3. KANTITATE HANDIAK KOPIATZEA"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:177
+msgid ""
+"If you publish printed copies of the <link linkend=\"fdl-"
+"document\">Document</link> numbering more than 100, and the Document's "
+"license notice requires <link linkend=\"fdl-cover-texts\">Cover Texts</"
+"link>, you must enclose the copies in covers that carry, clearly and "
+"legibly, all these Cover Texts: Front-Cover Texts on the front cover, and "
+"Back-Cover Texts on the back cover. Both covers must also clearly and "
+"legibly identify you as the publisher of these copies. The front cover must "
+"present the full title with all words of the title equally prominent and "
+"visible. You may add other material on the covers in addition. Copying with "
+"changes limited to the covers, as long as they preserve the title of the "
+"<link linkend=\"fdl-document\">Document</link> and satisfy these conditions, "
+"can be treated as verbatim copying in other respects."
+msgstr "<link linkend=\"fdl-document\">Dokumentu</link>aren 100 kopia baino gehiago argitaratzen badituzu, eta Dokumentuaren lizentzia-oharrak <link linkend=\"fdl-cover-texts\">Azaleko testuak</link> behar baditu, kopiei nahitaez jarri behar dizkiezu argi eta garbi irakurtzen diren Azaleko testu hauek: aurreko azaleko testuak aurreko azalean, eta Atzeko azaleko testuak atzeko azalean. Bi azalek modu argi eta irakurgarrian identifikatu behar zaituzte kopia horien argitaratzaile gisa. Aurreko azalak titulu osoa izan behar du, eta tituluaren hitz guztiak maila berdinean izan behar dute nabarmenak eta ikusteko modukoak. Horrez gainera, beste material batzuk ere gehi ditzakezu azaletan. Azaletara mugatutako aldaketekin egindako kopiak, <link linkend=\"fdl-document\">Dokumentu</link>aren titulua mantentzen bada eta baldintza horiek betez egiten badira, kopia literaltzat jo daiteke beste alderdi batzuei dagokienez."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:195 C/fdl-appendix.xml:195
+msgid ""
+"If the required texts for either cover are too voluminous to fit legibly, "
+"you should put the first ones listed (as many as fit reasonably) on the "
+"actual cover, and continue the rest onto adjacent pages."
+msgstr "Azaletan jarri beharreko testuak luzeegiak badira modu irakurgarrian ipintzeko, zerrendako lehenak jarri behar dituzu azalean bertan (sartzen diren guztiak), eta hurrengo orrietan jarraitu besteekin."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:202
+msgid ""
+"If you publish or distribute <link linkend=\"fdl-transparent\">Opaque</link> "
+"copies of the <link linkend=\"fdl-document\">Document</link> numbering more "
+"than 100, you must either include a machine-readable <link linkend=\"fdl-"
+"transparent\">Transparent</link> copy along with each Opaque copy, or state "
+"in or with each Opaque copy a publicly-accessible computer-network location "
+"containing a complete Transparent copy of the Document, free of added "
+"material, which the general network-using public has access to download "
+"anonymously at no charge using public-standard network protocols. If you use "
+"the latter option, you must take reasonably prudent steps, when you begin "
+"distribution of Opaque copies in quantity, to ensure that this Transparent "
+"copy will remain thus accessible at the stated location until at least one "
+"year after the last time you distribute an Opaque copy (directly or through "
+"your agents or retailers) of that edition to the public."
+msgstr "<link linkend=\"fdl-document\">Dokumentu</link>aren 100 kopia <link linkend=\"fdl-transparent\">Opako</link> argitaratzen edo banatzen badituzu, kopia Opako bakoitzarekin batera makinaz irakurtzeko moduko kopia <link linkend=\"fdl-transparent\">Garden</link> bat eman behar duzu, edo bestela, kopia Opako bakoitzean edo bakoitzarekin batera ordenagailu-sare bateko helbide bat adierazi beharko duzu, edonork libreki atzi dezakeena eta Dokumentuaren kopia Garden osoa daukana, gehitutako materialik gabe, sare-erabiltzaile arruntak anonimoki deskargatu ahal izateko doan eta sare-protokolo estandar publikoen bidez. Azken aukeraren bidetik jotzen baduzu, zentzuz eta zuhur jokatu behar duzu kopia Opako asko banatzen hasten zarenean, kopia Garden hori adierazitako kokalekuan urtebetean gutxienez erabilgarri eta atzigarri egongo dela segurtatzeko zuk edizio horren azken kopia Opakoa (zuzenean edo zure agente edo xehekarien bidez) publikoari banatzen diozunetik kontatzen hasita."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:222
+msgid ""
+"It is requested, but not required, that you contact the authors of the <link "
+"linkend=\"fdl-document\">Document</link> well before redistributing any "
+"large number of copies, to give them a chance to provide you with an updated "
+"version of the Document."
+msgstr "Bestalde, <link linkend=\"fdl-document\">Dokumentu</link>aren kopiak kantitate handian birbanatzen hasi aurretik, autoreekin harremanetan jar zaitezen eskatzen zaizu, behartu gabe, Dokumentuaren bertsio eguneratua eman ahal izan diezazuten."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:231 C/fdl-appendix.xml:231
+msgid "4. MODIFICATIONS"
+msgstr "4. ALDAKETAK"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:232
+msgid ""
+"You may copy and distribute a <link linkend=\"fdl-modified\">Modified "
+"Version</link> of the <link linkend=\"fdl-document\">Document</link> under "
+"the conditions of sections <link linkend=\"fdl-section2\">2</link> and <link "
+"linkend=\"fdl-section3\">3</link> above, provided that you release the "
+"Modified Version under precisely this License, with the Modified Version "
+"filling the role of the Document, thus licensing distribution and "
+"modification of the Modified Version to whoever possesses a copy of it. In "
+"addition, you must do these things in the Modified Version:"
+msgstr "<link linkend=\"fdl-document\">Dokumentu</link>aren <link linkend=\"fdl-modified\">Bertsio aldatua</link> kopiatu eta banatu dezakezu baldin eta hemen goiko <link linkend=\"fdl-section2\">2</link> eta <link linkend=\"fdl-section3\">3</link> ataletako baldintzak betetzen badituzu, kontuan izanik betiere Bertsio aldatua Lizentzia honen pean banatu behar duzula, Bertsio aldatua izanik Dokumentuaren funtzioa beteko duena, eta, beraz, Bertsio aldatua banatzeko edo aldatzeko baimena eman behar diozula kopia bat duen edonori. Horrez gainera, honako hauek egin behar dituzu Bertsio Aldatuan:"
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:248 C/fdl-appendix.xml:248
+msgid "A"
+msgstr "A"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:249
+msgid ""
+"Use in the <link linkend=\"fdl-title-page\">Title Page</link> (and on the "
+"covers, if any) a title distinct from that of the <link linkend=\"fdl-"
+"document\">Document</link>, and from those of previous versions (which "
+"should, if there were any, be listed in the History section of the "
+"Document). You may use the same title as a previous version if the original "
+"publisher of that version gives permission."
+msgstr "<link linkend=\"fdl-title-page\">Titulu-orri</link>an (eta azaletan, azalik badu) <link linkend=\"fdl-document\">Dokumentu</link>arena eta aurreko bertsioena ez den beste edozein titulu bat erabili behar duzu (aurreko bertsiorik badago, Dokumentuaren Historiaren atalean zerrendatuta egongo da). Aurreko bertsio horietako baten titulu bera erabil dezakezu, baldin eta jatorrizko argitaratzaileak horretarako baimena ematen badu."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:264 C/fdl-appendix.xml:264
+msgid "B"
+msgstr "B"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:265
+msgid ""
+"List on the <link linkend=\"fdl-title-page\">Title Page</link>, as authors, "
+"one or more persons or entities responsible for authorship of the "
+"modifications in the <link linkend=\"fdl-modified\">Modified Version</link>, "
+"together with at least five of the principal authors of the <link "
+"linkend=\"fdl-document\">Document</link> (all of its principal authors, if "
+"it has less than five)."
+msgstr "<link linkend=\"fdl-title-page\">Titulu-orri</link>an, autore gisa, <link linkend=\"fdl-modified\">Bertsio aldatu</link>an aldaketak egin dituen pertsona edo erakunde baten edo gehiagoren izena jarri behar duzu, eta, horrekin batera, <link linkend=\"fdl-document\">Dokumentu</link>aren bost egile nagusien izena gutxienez (eta bost baino gutxiago badira, guztiena)."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:279 C/fdl-appendix.xml:279
+msgid "C"
+msgstr "C"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:280
+msgid ""
+"State on the <link linkend=\"fdl-title-page\">Title Page</link> the name of "
+"the publisher of the <link linkend=\"fdl-modified\">Modified Version</link>, "
+"as the publisher."
+msgstr "<link linkend=\"fdl-title-page\">Titulu-orri</link>an <link  linkend=\"fdl-modified\">Bertsio aldatu</link>aren argitaratzailearen izena jarri behar duzu, argitaratzaile gisa."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:291 C/fdl-appendix.xml:291
+msgid "D"
+msgstr "D"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:292
+msgid ""
+"Preserve all the copyright notices of the <link linkend=\"fdl-"
+"document\">Document</link>."
+msgstr "<link  linkend=\"fdl-document\">Dokumentu</link>aren copyright-ohar guztiak gorde behar dituzu."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:301 C/fdl-appendix.xml:301
+msgid "E"
+msgstr "E"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:302 C/fdl-appendix.xml:302
+msgid ""
+"Add an appropriate copyright notice for your modifications adjacent to the "
+"other copyright notices."
+msgstr "Zure aldaketei dagokien copyright-oharra gehitu behar duzu beste copyright-oharren ondoan."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:311 C/fdl-appendix.xml:311
+msgid "F"
+msgstr "F"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:312
+msgid ""
+"Include, immediately after the copyright notices, a license notice giving "
+"the public permission to use the <link linkend=\"fdl-modified\">Modified "
+"Version</link> under the terms of this License, in the form shown in the "
+"Addendum below."
+msgstr "Copyright-oharren jarraian, lizentzia-ohar bat ipini behar duzu, jendeari baimena emateko <link linkend=\"fdl-modified\">Bertsio aldatua</link> erabil dezan Lizentzia horren baldintzen pean, beheko Eranskinean azaltzen den bezala."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:324 C/fdl-appendix.xml:324
+msgid "G"
+msgstr "G"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:325
+msgid ""
+"Preserve in that license notice the full lists of <link linkend=\"fdl-"
+"invariant\"> Invariant Sections</link> and required <link linkend=\"fdl-"
+"cover-texts\">Cover Texts</link> given in the <link linkend=\"fdl-"
+"document\">Document's</link> license notice."
+msgstr "Lizentzia-ohar horretan <link  linkend=\"fdl-document\">Dokumentu</link>aren lizentzia-oharrean adierazitako <link  linkend=\"fdl-invariant\">Atal aldaezin</link> eta jarri beharreko <link linkend=\"fdl-cover-texts\">Azaleko testu</link> guztien zerrenda gorde behar duzu."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:337 C/fdl-appendix.xml:337
+msgid "H"
+msgstr "H"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:338 C/fdl-appendix.xml:338
+msgid "Include an unaltered copy of this License."
+msgstr "Lizentzia honen kopia ere, aldaketarik gabe jarri behar duzu."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:346 C/fdl-appendix.xml:346
+msgid "I"
+msgstr "I"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:347
+msgid ""
+"Preserve the section entitled <quote>History</quote>, and its title, and add "
+"to it an item stating at least the title, year, new authors, and publisher "
+"of the <link linkend=\"fdl-modified\">Modified Version</link> as given on "
+"the <link linkend=\"fdl-title-page\">Title Page</link>. If there is no "
+"section entitled <quote>History</quote> in the <link linkend=\"fdl-"
+"document\">Document</link>, create one stating the title, year, authors, and "
+"publisher of the Document as given on its Title Page, then add an item "
+"describing the Modified Version as stated in the previous sentence."
+msgstr "<quote>Historia</quote> izeneko atala gorde behar duzu, baita bere titulua ere, eta gutxienez <link linkend=\"fdl-modified\">Bertsio aldatuaren</link> izenburua, urtea, autore berriak eta argitaratzailea aipatuko dituen elementu bat gehitu behar diozu, <link linkend=\"fdl-title-page\">Titulu-orri</link>an agertzen den bezala. <quote>Historia</quote> izeneko atalik ez badago <link linkend=\"fdl-document\">Dokumentu</link>an, zeuk sortu beharko duzu, Dokumentuaren titulua, urtea, autoreak eta argitaratzailea adierazteko Dokumentuaren Titulu-orrian agertzen den bezala, eta, gainera, Bertsio aldatua deskribatzeko beste elementu bat gehitu beharko duzu aurreko esaldian azaldutako moduan."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:365 C/fdl-appendix.xml:365
+msgid "J"
+msgstr "J"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:366
+msgid ""
+"Preserve the network location, if any, given in the <link linkend=\"fdl-"
+"document\">Document</link> for public access to a <link linkend=\"fdl-"
+"transparent\">Transparent</link> copy of the Document, and likewise the "
+"network locations given in the Document for previous versions it was based "
+"on. These may be placed in the <quote>History</quote> section. You may omit "
+"a network location for a work that was published at least four years before "
+"the Document itself, or if the original publisher of the version it refers "
+"to gives permission."
+msgstr "Dokumentuaren kopia <link linkend=\"fdl-transparent\">Gardena</link> publikoki atzitzeko <link linkend=\"fdl-document\">Dokumentu</link>an ematen den sare-helbidea (helbiderik ematen bada) gorde behar duzu, eta, era berean, Dokumentuaren oinarri izan diren aurreko bertsioentzat ematen diren sare-helbideak ere bai. Helbide horiek <quote>Historia</quote> atalean sar daitezke. Sare-helbideak ez dira nahitaez jarri behar, Dokumentua bera baino gutxienez lau urte lehenago argitaratutako lanari dagozkionak baldin badira, edo horretarako baimena ematen badu bertsioaren jatorrizko argitaratzaileak."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:383 C/fdl-appendix.xml:383
+msgid "K"
+msgstr "K"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:384
+msgid ""
+"In any section entitled <quote>Acknowledgements</quote> or "
+"<quote>Dedications</quote>, preserve the section's title, and preserve in "
+"the section all the substance and tone of each of the contributor "
+"acknowledgements and/or dedications given therein."
+msgstr "<quote>Eskertzak</quote> edo <quote>Eskaintzak</quote> izeneko edozein ataletan, atalaren titulua gorde behar da, eta ataleko eskertza edota eskaintza bakoitzean egileak darabilen gai eta tonua errespetatu behar dira."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:396 C/fdl-appendix.xml:396
+msgid "L"
+msgstr "L"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:397
+msgid ""
+"Preserve all the <link linkend=\"fdl-invariant\">Invariant Sections</link> "
+"of the <link linkend=\"fdl-document\">Document</link>, unaltered in their "
+"text and in their titles. Section numbers or the equivalent are not "
+"considered part of the section titles."
+msgstr "Errespetatu <link linkend=\"fdl-document\">Dokumentu</link>aren <link linkend=\"fdl-invariant\">Atal aldaezin</link> guztiak, testuak eta tituluak batere aldatu gabe. Atal-zenbakiak edo haien baliokideak ez dira atalaren tituluaren zatitzat hartzen."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:409 C/fdl-appendix.xml:409
+msgid "M"
+msgstr "M"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:410
+msgid ""
+"Delete any section entitled <quote>Endorsements</quote>. Such a section may "
+"not be included in the <link linkend=\"fdl-modified\">Modified Version</"
+"link>."
+msgstr "Ezabatu <quote>Oniritziak</quote> titulua duen edozein atal. Horrelako atal bat ezin da <link linkend=\"fdl-modified\">Aldatutako bertsio</link>aren barruan egon."
+
+#. (itstool) path: formalpara/title
+#: C/index.docbook:421 C/fdl-appendix.xml:421
+msgid "N"
+msgstr "N"
+
+#. (itstool) path: formalpara/para
+#: C/index.docbook:422
+msgid ""
+"Do not retitle any existing section as <quote>Endorsements</quote> or to "
+"conflict in title with any <link linkend=\"fdl-invariant\">Invariant "
+"Section</link>."
+msgstr "Lehendik dagoen atal bati ez jarri <quote>oniritziak</quote> titulua ez eta <link linkend=\"fdl-invariant\">Atal aldaezin</link>en baten tituluarekin gatazka sor lezakeena ere."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:432
+msgid ""
+"If the <link linkend=\"fdl-modified\">Modified Version</link> includes new "
+"front-matter sections or appendices that qualify as <link linkend=\"fdl-"
+"secondary\">Secondary Sections</link> and contain no material copied from "
+"the Document, you may at your option designate some or all of these sections "
+"as invariant. To do this, add their titles to the list of <link "
+"linkend=\"fdl-invariant\">Invariant Sections</link> in the Modified "
+"Version's license notice. These titles must be distinct from any other "
+"section titles."
+msgstr "<link linkend=\"fdl-modified\">Bertsio aldatuak</link> gai nagusiari buruzko atal berriak edo eranskinak baditu, <link linkend=\"fdl-secondary\">Atal Sekundario</link> gisa agertzen direnak, eta elementu horiek Dokumentutik kopiatutako materialik ez badute, atal horietako batzuk edo denak aldaezin izenda ditzakezu zuk hala nahi izanez gero. Horretarako, gehitu atal horien tituluak <link linkend=\"fdl-invariant\">Atal aldaezin</link>en zerrendan, Bertsio aldatuaren lizentzia-oharrean. Titulu horiek gainerako atalen tituluen ezberdinak izan behar dute."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:444
+msgid ""
+"You may add a section entitled <quote>Endorsements</quote>, provided it "
+"contains nothing but endorsements of your <link linkend=\"fdl-"
+"modified\">Modified Version</link> by various parties--for example, "
+"statements of peer review or that the text has been approved by an "
+"organization as the authoritative definition of a standard."
+msgstr "<quote>Oniritziak</quote> titulua duen atala gehi dezakezu, baldin eta zure <link linkend=\"fdl-modified\">Bertsio aldatu</link>ari buruz alderdiek emandako oniritziak soilik biltzen badira, eta ez beste ezer --adibidez, adituek egindako ikuskatzea edo erakunde batek testua estandartzat onartu duela, eta abar--."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:453
+msgid ""
+"You may add a passage of up to five words as a <link linkend=\"fdl-cover-"
+"texts\">Front-Cover Text</link>, and a passage of up to 25 words as a <link "
+"linkend=\"fdl-cover-texts\">Back-Cover Text</link>, to the end of the list "
+"of <link linkend=\"fdl-cover-texts\">Cover Texts</link> in the <link "
+"linkend=\"fdl-modified\">Modified Version</link>. Only one passage of Front-"
+"Cover Text and one of Back-Cover Text may be added by (or through "
+"arrangements made by) any one entity. If the <link linkend=\"fdl-"
+"document\">Document</link> already includes a cover text for the same cover, "
+"previously added by you or by arrangement made by the same entity you are "
+"acting on behalf of, you may not add another; but you may replace the old "
+"one, on explicit permission from the previous publisher that added the old "
+"one."
+msgstr "Gehienez bost hitz dituen pasartea gehi dezakezu <link linkend=\"fdl-cover-texts\">Aurreko azaleko testu</link> gisa, eta gehienez 25 hitzeko pasartea <link linkend=\"fdl-cover-texts\">Atzeko azaleko testu</link> gisa <link linkend=\"fdl-modified\">Bertsio aldatu</link>aren <link linkend=\"fdl-cover-texts\">Azaleko testu</link>en zerrendaren bukaeran. Aurreko azaleko testu bakar bat eta Atzeko azaleko testu bat gehi daiteke entitate baten bidez (edo entitate batek egindako egokitzapenen bidez). Dagoeneko <link linkend=\"fdl-document\">Dokumentu</link>ak azaleko testua baldin badauka azal berarentzat, aurretik zuk edo zu ordezkatzen zaituen entitateak gehitutakoa, ezingo duzu beste testurik gehitu, baina nahi izanez gero, lehendik dagoena ordeztu dezakezu, testu zaharra gehitu zuen argitaratzailearen baimen esplizitua baldin baduzu."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:470
+msgid ""
+"The author(s) and publisher(s) of the <link linkend=\"fdl-"
+"document\">Document</link> do not by this License give permission to use "
+"their names for publicity for or to assert or imply endorsement of any <link "
+"linkend=\"fdl-modified\">Modified Version </link>."
+msgstr "Lizentzia honen bidez <link linkend=\"fdl-document\">Dokumentu</link>aren autoreak (edo autoreek) eta argitaratzaileak (edo argitaratzaileek) ez dute baimenik ematen haien izenak publizitatean erabiltzeko edo <link  linkend=\"fdl-modified\">Bertsio aldatu</link>en oniritzia eragiteko edo adierazteko"
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:480 C/fdl-appendix.xml:480
+msgid "5. COMBINING DOCUMENTS"
+msgstr "5. DOKUMENTUAK KONBINATZEA"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:481
+msgid ""
+"You may combine the <link linkend=\"fdl-document\">Document</link> with "
+"other documents released under this License, under the terms defined in "
+"<link linkend=\"fdl-section4\">section 4</link> above for modified versions, "
+"provided that you include in the combination all of the <link linkend=\"fdl-"
+"invariant\">Invariant Sections</link> of all of the original documents, "
+"unmodified, and list them all as Invariant Sections of your combined work in "
+"its license notice."
+msgstr "Lizentzia honen pean argitaratutako beste dokumentu batzuekin konbina dezakezu <link linkend=\"fdl-document\">Dokumentua</link>, goian <link linkend=\"fdl-section4\">4. atalean</link> biltzen diren baldintzak betetzen badituzu eta bateratzean jatorrizko dokumentuen <link linkend=\"fdl-invariant\">Atal aldaezin</link> guztiak sartzen badituzu aldatu gabe eta guztiak Atal aldaezin gisa zerrendatuta zure lan konbinatuaren lizentzia-oharrean."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:492
+msgid ""
+"The combined work need only contain one copy of this License, and multiple "
+"identical <link linkend=\"fdl-invariant\">Invariant Sections</link> may be "
+"replaced with a single copy. If there are multiple Invariant Sections with "
+"the same name but different contents, make the title of each such section "
+"unique by adding at the end of it, in parentheses, the name of the original "
+"author or publisher of that section if known, or else a unique number. Make "
+"the same adjustment to the section titles in the list of Invariant Sections "
+"in the license notice of the combined work."
+msgstr "Lan konbinatuak Lizentzia honen kopia bakarra baino ez du behar, eta hainbat <link linkend=\"fdl-invariant\">Atal aldaezin</link> berdin badaude, kopia bakarrarekin ordeztu daitezke. Izen bera baina eduki ezberdina duten hainbat Atal aldaezin baldin badaude, atal bakoitzaren titulua desberdindu eta titulu bakar bihur ezazu, bukaeran autorearen edo argitaratzailearen izena jarriz parentesi artean, edo errepikatzen ez den zenbaki bat. Egin ezazu egokitzapen bera Atal aldaezinen zerrendako atal-tituluetan, lan konbinatuaren lizentzia-oharrean."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:505
+msgid ""
+"In the combination, you must combine any sections entitled <quote>History</"
+"quote> in the various original documents, forming one section entitled "
+"<quote>History</quote>; likewise combine any sections entitled "
+"<quote>Acknowledgements</quote>, and any sections entitled "
+"<quote>Dedications</quote>. You must delete all sections entitled "
+"<quote>Endorsements.</quote>"
+msgstr "Konbinazioan, jatorrizko dokumentuetan <quote>Historia</quote> titulua duten atalak konbinatu behar dituzu, eta <quote>Historia</quote> tituludun atal bakar bat osatu. Era berean, <quote>Eskertzak</quote> eta <quote>Eskaintzak</quote> tituluak dituzten atal guztiak bateratu. <quote>Oniritziak</quote> titulua duten sekzio guztiak, aldiz, ezabatu egin behar dituzu."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:516 C/fdl-appendix.xml:516
+msgid "6. COLLECTIONS OF DOCUMENTS"
+msgstr "6. DOKUMENTU-BILDUMAK"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:517
+msgid ""
+"You may make a collection consisting of the <link linkend=\"fdl-"
+"document\">Document</link> and other documents released under this License, "
+"and replace the individual copies of this License in the various documents "
+"with a single copy that is included in the collection, provided that you "
+"follow the rules of this License for verbatim copying of each of the "
+"documents in all other respects."
+msgstr "<link  linkend=\"fdl-document\">Dokumentu</link> honekin eta lizentzia honekin argitaratutako beste dokumentu batzuekin bilduma bat osa dezakezu, eta, dokumentu bakoitzarekin batera ematen den Lizentziaren kopiaren ordez, Lizentzia bakarra eman dezakezu bilduma osoarentzat, baldin eta dokumentu bakoitzaren kopia literalak egiteko lizentzia honek ezartzen dituen baldintzak betetzen badituzu beste alderdi guztiei dagokienez."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:527 C/fdl-appendix.xml:527
+msgid ""
+"You may extract a single document from such a collection, and distribute it "
+"individually under this License, provided you insert a copy of this License "
+"into the extracted document, and follow this License in all other respects "
+"regarding verbatim copying of that document."
+msgstr "Bilduma horretatik dokumentu bat atera eta banaka banatu dezakezu Lizentzia honen pean, baldin eta ateratako dokumentuari Lizentziaren kopia bat jartzen badiozu, eta kopia literalei dagokienez Lizentziaren beste alderdi guztiak betetzen badituzu."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:537 C/fdl-appendix.xml:537
+msgid "7. AGGREGATION WITH INDEPENDENT WORKS"
+msgstr "7. LAN INDEPENDENTEAK GAINERATZEA"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:538
+msgid ""
+"A compilation of the <link linkend=\"fdl-document\">Document</link> or its "
+"derivatives with other separate and independent documents or works, in or on "
+"a volume of a storage or distribution medium, does not as a whole count as a "
+"<link linkend=\"fdl-modified\">Modified Version</link> of the Document, "
+"provided no compilation copyright is claimed for the compilation. Such a "
+"compilation is called an <quote>aggregate</quote>, and this License does not "
+"apply to the other self-contained works thus compiled with the Document , on "
+"account of their being thus compiled, if they are not themselves derivative "
+"works of the Document. If the <link linkend=\"fdl-cover-texts\">Cover Text</"
+"link> requirement of <link linkend=\"fdl-section3\">section 3</link> is "
+"applicable to these copies of the Document, then if the Document is less "
+"than one quarter of the entire aggregate, the Document's Cover Texts may be "
+"placed on covers that surround only the Document within the aggregate. "
+"Otherwise they must appear on covers around the whole aggregate."
+msgstr "<link linkend=\"fdl-document\">Dokumentua</link> edo dokumentuaren eratorriak beste dokumentu edo lan bereizi batzuekin batera elkartzea --biltegi-bolumen batean edo banaketarako euskarri batean-- ez da Dokumentuaren <link linkend=\"fdl-modified\">Bertsio aldatu</link>tzat jotzen bere osotasunean, non eta ez den konpilazioarengatik konpilazio-copyrightik eskatzen. Horrelako konpilazioei <quote>agregazio</quote> esaten zaie, eta Lizentzia hau ez zaie aplikatuko Dokumentuarekin batera konpilazioan sartutako gainerako lanei, konpilazioan sartu izanagatik bakarrik, baldin eta ez badira Dokumentuaren lan eratorriak. <link linkend=\"fdl-cover-texts\">Azaleko testu</link>ari dagokion <link linkend=\"fdl-section3\">3. ataleko</link> betebeharra Dokumentuaren kopia hauei aplikatzerik baldin badago, Dokumentua agregazioaren barnean biltzen duten azaletan bakarrik jar daitezke Azaleko testuak Dokumentua agregazio osoaren laurdena baino txikiagoa bada. Bestela, agregazio osoa inguratzen duten azaletan jarri behar dira testu horiek."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:561 C/fdl-appendix.xml:561
+msgid "8. TRANSLATION"
+msgstr "8. ITZULPENA"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:562
+msgid ""
+"Translation is considered a kind of modification, so you may distribute "
+"translations of the <link linkend=\"fdl-document\">Document</link> under the "
+"terms of <link linkend=\"fdl-section4\">section 4</link>. Replacing <link "
+"linkend=\"fdl-invariant\"> Invariant Sections</link> with translations "
+"requires special permission from their copyright holders, but you may "
+"include translations of some or all Invariant Sections in addition to the "
+"original versions of these Invariant Sections. You may include a translation "
+"of this License provided that you also include the original English version "
+"of this License. In case of a disagreement between the translation and the "
+"original English version of this License, the original English version will "
+"prevail."
+msgstr "Itzulpena aldaketatzat jotzen da, eta, beraz, <link linkend=\"fdl-document\">Dokumentu</link>aren itzulpenak <link linkend=\"fdl-section4\">4. ataleko</link> baldintzen pean banatu ditzakezu. <link linkend=\"fdl-invariant\"> Atal aldaezin</link>en ordez itzulpena bakarrik jartzeko, copyright-jabeen baimena behar da, baina Atal aldaezin batzuen edo guztien itzulpenak jar ditzakezu Atal aldaezin horien jatorrizko bertsioekin batera. Lizentzia honen itzulpena ere jar dezakezu, baldin eta ingelesezko jatorrizko bertsioa ere jartzen baduzu. Lizentzia honen itzulpena eta jatorrizko ingelesezko bertsioa bat ez badatoz, jatorrizko bertsioak balioko du."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:580 C/fdl-appendix.xml:580
+msgid "9. TERMINATION"
+msgstr "9. AMAIERA"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:581
+msgid ""
+"You may not copy, modify, sublicense, or distribute the <link linkend=\"fdl-"
+"document\">Document</link> except as expressly provided for under this "
+"License. Any other attempt to copy, modify, sublicense or distribute the "
+"Document is void, and will automatically terminate your rights under this "
+"License. However, parties who have received copies, or rights, from you "
+"under this License will not have their licenses terminated so long as such "
+"parties remain in full compliance."
+msgstr "Lizentzia honen baitan espresuki adierazitakoa betetzen ez bada, debekatuta dago <link linkend=\"fdl-document\">Dokumentua</link> kopiatzea, aldatzea, azpilizentziatzea edo banatzea. Dokumentua beste edozein eratan kopiatu, aldatu, azpilizentziatu edo banatzeko saio oro deuseza izango da, eta Lizentzia honek ematen dizkizun eskubideak automatikoki kenduko zaizkizu. Dena den, Lizentzia honen pean zuregandik kopiak edo eskubideak jaso dituztenei ez zaizkie lizentziak kenduko, baldintza guztiak betetzen dituzten bitartean."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:594 C/fdl-appendix.xml:594
+msgid "10. FUTURE REVISIONS OF THIS LICENSE"
+msgstr "10. LIZENTZIA HONEN ETORKIZUNEKO BERRIKUSPENAK"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:595
+msgid ""
+"The <ulink type=\"http\" url=\"http://www.gnu.org/fsf/fsf.html\">Free "
+"Software Foundation</ulink> may publish new, revised versions of the GNU "
+"Free Documentation License from time to time. Such new versions will be "
+"similar in spirit to the present version, but may differ in detail to "
+"address new problems or concerns. See <ulink type=\"http\" url=\"http://"
+"www.gnu.org/copyleft\">http://www.gnu.org/copyleft/</ulink>."
+msgstr "<ulink type=\"http\" url=\"http://www.gnu.org/fsf/fsf.html\">Free Software Foundation</ulink>ek GNU noizean behin Dokumentazio Librearen Lizentziaren bertsio berrituak eta birmoldatuak argitaratuko ditu. Bertsio berri horiek egungoaren antzekoak izango dira espirituz, baina, arazo edo kezka berriei aurre egin beharko dietenez, litekeena da zehatz-mehatz bat ez etortzea. Ikus <ulink type=\"http\" url=\"http://www.gnu.org/copyleft\">http://www.gnu.org/copyleft/</ulink>."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:606
+msgid ""
+"Each version of the License is given a distinguishing version number. If the "
+"<link linkend=\"fdl-document\">Document</link> specifies that a particular "
+"numbered version of this License <quote>or any later version</quote> applies "
+"to it, you have the option of following the terms and conditions either of "
+"that specified version or of any later version that has been published (not "
+"as a draft) by the Free Software Foundation. If the Document does not "
+"specify a version number of this License, you may choose any version ever "
+"published (not as a draft) by the Free Software Foundation."
+msgstr "Lizentziaren bertsio bakoitzak bertsio-zenbaki desberdindua dauka. <link linkend=\"fdl-document\">Dokumentu</link>an zehazten bada Lizentzia honen bertsio-zenbaki jakin bat <quote>edo bertsio berriago bat</quote> dagokiola, zehaztutako bertsioko baldintzak edo Free Software Foundation-ek argitaratutako (ez zirriborro gisako) bertsio berriago bateko baldintzak betetzeko aukera izango duzu. Dokumentuak ez badu Lizentzia honen bertsio-zenbakirik zehazten, Free Software Foundation-ek argitaratutako bertsioetako edozein aukeratu dezakezu (baina ez zirriborro gisa argitaratutakoa)."
+
+#. (itstool) path: sect1/title
+#: C/index.docbook:621 C/fdl-appendix.xml:621
+msgid "Addendum"
+msgstr "Eranskina"
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:622 C/fdl-appendix.xml:622
+msgid ""
+"To use this License in a document you have written, include a copy of the "
+"License in the document and put the following copyright and license notices "
+"just after the title page:"
+msgstr "Zuk idatzitako dokumentu batean Lizentzia hau erabiltzeko, jar ezazu Lizentziaren kopia bat dokumentuan, eta titulu-orriaren jarraian, berriz, copyrighta eta lizentzia-ohar hauek:"
+
+#. (itstool) path: blockquote/para
+#: C/index.docbook:629 C/fdl-appendix.xml:629
+msgid "Copyright YEAR YOUR NAME."
+msgstr "Copyright URTEA ZURE IZENA."
+
+#. (itstool) path: blockquote/para
+#: C/index.docbook:632
+msgid ""
+"Permission is granted to copy, distribute and/or modify this document under "
+"the terms of the GNU Free Documentation License, Version 1.1 or any later "
+"version published by the Free Software Foundation; with the <link "
+"linkend=\"fdl-invariant\">Invariant Sections</link> being LIST THEIR TITLES, "
+"with the <link linkend=\"fdl-cover-texts\">Front-Cover Texts</link> being "
+"LIST, and with the <link linkend=\"fdl-cover-texts\">Back-Cover Texts</link> "
+"being LIST. A copy of the license is included in the section entitled "
+"<quote>GNU Free Documentation License</quote>."
+msgstr "Baimena ematen da dokumentu hau kopiatu, banatu eta/edo aldatzeko Free Software Foundation-ek argitaratutako GNU Dokumentazio Librearen Lizentziaren 1.1. bertsioan edo berriago batean ezarritako baldintzak betetzen badira; <link linkend=\"fdl-invariant\">Atal Aldaezin</link> hauekin: ZERRENDATU TITULUAK, <link linkend=\"fdl-cover-texts\">Aurreko azal</link>eko testu hauekin: IDATZI ZERRENDA, eta <link linkend=\"fdl-cover-texts\">Atzeko azal</link>eko testu hauekin: IDATZI ZERRENDA. Lizentziaren kopia bat aurkituko duzu <quote>GNU Dokumentazio Librearen lizentzia</quote> atalean."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:647
+msgid ""
+"If you have no <link linkend=\"fdl-invariant\">Invariant Sections</link>, "
+"write <quote>with no Invariant Sections</quote> instead of saying which ones "
+"are invariant. If you have no <link linkend=\"fdl-cover-texts\">Front-Cover "
+"Texts</link>, write <quote>no Front-Cover Texts</quote> instead of "
+"<quote>Front-Cover Texts being LIST</quote>; likewise for <link "
+"linkend=\"fdl-cover-texts\">Back-Cover Texts</link>."
+msgstr "<link linkend=\"fdl-invariant\">Atal aldaezin</link>ik ez baduzu, idatzi <quote>Atal aldaezinik gabe</quote> aldaezinak zein diren adierazi beharrean. Ez baduzu <link linkend=\"fdl-cover-texts\">Aurreko azaleko testu</link>rik, idatzi <quote>Aurreko azaleko testurik gabe</quote> <quote>Aurreko azaleko testu hauekin: ZERRENDA</quote> jarri beharrean, eta gauza bera <link linkend=\"fdl-cover-texts\">Atzeko azaleko testu</link>ekin."
+
+#. (itstool) path: sect1/para
+#: C/index.docbook:657
+msgid ""
+"If your document contains nontrivial examples of program code, we recommend "
+"releasing these examples in parallel under your choice of free software "
+"license, such as the <ulink type=\"http\" url=\"http://www.gnu.org/copyleft/"
+"gpl.html\"> GNU General Public License</ulink>, to permit their use in free "
+"software."
+msgstr "Zure dokumentuan programa-kodearen adibide ez-tribialik baldin badago, adibide horiek paraleloan argitaratzea gomendatzen dizugu eta zeuk aukeratu software librearen lizentzia eman nahi diezun, <ulink type=\"http\"  url=\"http://www.gnu.org/copyleft/gpl.html\">GNU Lizentzia Publiko Orokorra</ulink> lizentzian esaterako, software libre gisa erabil ahal izan daitezen."
 
 #. (itstool) path: copyright/year
 #: C/fdl-appendix.xml:16
@@ -3380,24 +4188,6 @@ msgid ""
 "<_:postcode-4/> <_:country-5/>"
 msgstr "Free Software Foundation, Inc. <_:street-1/>, <_:city-2/>, <_:state-3/> <_:postcode-4/> <_:country-5/>"
 
-#. (itstool) path: legalnotice/para
-#: C/fdl-appendix.xml:19
-msgid ""
-"<_:address-1/> Everyone is permitted to copy and distribute verbatim copies "
-"of this license document, but changing it is not allowed."
-msgstr "<_:address-1/> Edonork egin eta banatu ditzake lizentzia-dokumentu honen kopia literalak, baina debekatuta dago dokumentuan aldaketak egitea."
-
-#. (itstool) path: appendix/title
-#. (itstool) path: para/quote
-#: C/fdl-appendix.xml:28 C/fdl-appendix.xml:642
-msgid "GNU Free Documentation License"
-msgstr "GNU Dokumentazio librearen lizentzia"
-
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:31
-msgid "0. PREAMBLE"
-msgstr "0.  AITZINSOLASA"
-
 #. (itstool) path: para/quote
 #: C/fdl-appendix.xml:34
 msgid "free"
@@ -3428,23 +4218,6 @@ msgid ""
 "software."
 msgstr "Lizentzia hau <_:quote-1/> modukoa da, hau da, dokumentu honetatik eratorritako lan guztiek ere libreak izan behar dute zentzu berean. GNU Lizentzia Publiko Orokorra (software librearentzat diseinatutako \"copyleft\" lizentzia) osatzen du."
 
-#. (itstool) path: sect1/para
-#: C/fdl-appendix.xml:50
-msgid ""
-"We have designed this License in order to use it for manuals for free "
-"software, because free software needs free documentation: a free program "
-"should come with manuals providing the same freedoms that the software does. "
-"But this License is not limited to software manuals; it can be used for any "
-"textual work, regardless of subject matter or whether it is published as a "
-"printed book. We recommend this License principally for works whose purpose "
-"is instruction or reference."
-msgstr "Lizentzia hau software librearen eskuliburuentzat erabiltzeko diseinatu dugu, izan ere, software libreak dokumentazio librea behar baitu. Programa libre baten eskuliburuak software librearen askatasun berberak izan behar ditu. Baina lizentzia hau ez da software-eskuliburuentzat soilik; edozein testu-lanentzat erabil daiteke, zein gairi buruzkoa den eta liburu gisa inprimatua dagoen ala ez kontuan hartu gabe. Lizentzia hau batez ere gida edo erreferentzia izatea helburu duten lanentzat erabiltzea gomendatzen dugu."
-
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:62
-msgid "1. APPLICABILITY AND DEFINITIONS"
-msgstr "1.  APLIKAGARRITASUNA ETA DEFINIZIOAK"
-
 #. (itstool) path: para/quote
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:67 C/fdl-appendix.xml:82 C/fdl-appendix.xml:99
@@ -3471,7 +4244,7 @@ msgid ""
 "placed by the copyright holder saying it can be distributed under the terms "
 "of this License. The <_:quote-1/>, below, refers to any such manual or work. "
 "Any member of the public is a licensee, and is addressed as <_:quote-2/>."
-msgstr "Eskuliburu edo bestelako lan bati Lizentzia honen baldintzen pean bana daitekeela adierazten duen oharra jarri baldin badio egile-eskubideen jabeak, eskuliburu edo lan horri lizentzia hau aplikatuko zaio. Beheo <_:quote-1/> horrek horrelako eskuliburu edo lanei egiten die erreferentzia. Publikoko edonor da lizentziaren hartzaile, eta <_:quote-2/> bidez adierazten da."
+msgstr "Eskuliburu edo bestelako lan bati Lizentzia honen baldintzen pean bana daitekeela adierazten duen oharra jarri baldin badio egile-eskubideen jabeak, eskuliburu edo lan horri lizentzia hau aplikatuko zaio. Beheko <_:quote-1/> horrek horrelako eskuliburu edo lanei egiten die erreferentzia. Publikoko edonor da lizentziaren hartzaile, eta <_:quote-2/> bidez adierazten da."
 
 #. (itstool) path: para/quote
 #. (itstool) path: para/link
@@ -3543,7 +4316,7 @@ msgid ""
 "The <_:quote-1/> are certain short passages of text that are listed, as "
 "Front-Cover Texts or Back-Cover Texts, in the notice that says that the "
 "<_:link-2/> is released under this License."
-msgstr ""
+msgstr "<_:quote-1/> testu zati laburrak dira eta 'Aurreko azaleko testu' edo 'Atzeko azaleko testu' gisa aipatzen dira <_:link-2/> lizentzia honen pean argitaratzen dela dioen oharrean."
 
 #. (itstool) path: para/quote
 #. (itstool) path: para/link
@@ -3573,25 +4346,12 @@ msgid ""
 "is not Transparent. A copy that is not <_:quote-3/> is called <_:quote-4/>."
 msgstr ""
 
-#. (itstool) path: sect1/para
-#: C/fdl-appendix.xml:128
-msgid ""
-"Examples of suitable formats for Transparent copies include plain ASCII "
-"without markup, Texinfo input format, LaTeX input format, SGML or XML using "
-"a publicly available DTD, and standard-conforming simple HTML designed for "
-"human modification. Opaque formats include PostScript, PDF, proprietary "
-"formats that can be read and edited only by proprietary word processors, "
-"SGML or XML for which the DTD and/or processing tools are not generally "
-"available, and the machine-generated HTML produced by some word processors "
-"for output purposes only."
-msgstr "Kopia Gardenak egiteko erabil daitezkeen formatu egokien artean, honako hauek ditugu, besteak beste: markaketarik gabeko ASCII soila, Texinfo sarrera-formatua, LaTex sarrera-formatua, SGML edo XML jendeak erabiltzeko moduko DTDarekin, eta pertsonek aldatu ahal izateko diseinatutako HTML sinple eta estandarrarekiko egokitua. Formatu opakoen artean, berriz, honako hauek ditugu: PostScript, PDF, testu-prozesadore jabedunek soilik irakurri eta edita ditzaketen testu-formatu jabedunak, SGML edo XML bereziak (DTD eta/edo prozesatze-tresna erabilgarririk apenas dutenak), eta zenbait testu-prozesadorek irteerako emaitza gisa soilik makina bidez sortutako HTMLak."
-
 #. (itstool) path: para/quote
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:142 C/fdl-appendix.xml:146 C/fdl-appendix.xml:250
 #: C/fdl-appendix.xml:266 C/fdl-appendix.xml:281 C/fdl-appendix.xml:352
 msgid "Title Page"
-msgstr "Orriaren izenburua"
+msgstr "Orriaren titulua"
 
 #. (itstool) path: sect1/para
 #: C/fdl-appendix.xml:141
@@ -3602,12 +4362,7 @@ msgid ""
 "any title page as such, <_:quote-2/> means the text near the most prominent "
 "appearance of the work's title, preceding the beginning of the body of the "
 "text."
-msgstr ""
-
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:153
-msgid "2. VERBATIM COPYING"
-msgstr "2. KOPIA LITERALAK"
+msgstr "<_:quote-1/>k esan nahi duena zera da: inprimatutako liburu bati dagokionez, titulu-orria bera eta lizentzia honek titulu-orrian agertzera behartzen duen materiala modu irakurgarrian biltzeko behar diren orriak. Titulu-orririk berez ez duten formatuetan egindako lanetan, <_:quote-2/>k esan nahi duena da, testuaren gorputza hasi aurretik, gehien nabarmenduta agertzen den lanaren tituluaren ondoan agertzen den testua."
 
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:166 C/fdl-appendix.xml:551
@@ -3626,19 +4381,7 @@ msgid ""
 "distribute. However, you may accept compensation in exchange for copies. If "
 "you distribute a large enough number of copies you must also follow the "
 "conditions in <_:link-2/>."
-msgstr "<_:link-1/> edozein euskarritan kopiatu eta banatu dezakezu, komertzialki zein ez-komertzialki, baldin eta Lizentzia hau, copyright-oharrak eta Dokumentuari lizentzia hau aplikatzen zaiola adierazten duen lizentzia-oharra jartzen bazaie kopia guztiei, eta Lizentzia honi beste inolako baldintzarik gehitzen ez badiozu. Egiten edo banatzen dituzun kopietan ezin da erabili irakurketa edo kopiak egitea eragozten edo kontrolatzen duen inolako baliabide teknikorik. Nolanahi ere, kopiak egitearen truke ordaina jasotzea onartzen da. Kopia asko banatzen baduzu (hurrengo atalean zehazten da kopurua), <_:link-2/>-eko baldintzak ere bete behar dituzu."
-
-#. (itstool) path: sect1/para
-#: C/fdl-appendix.xml:169
-msgid ""
-"You may also lend copies, under the same conditions stated above, and you "
-"may publicly display copies."
-msgstr "Goian azaldutako baldintza berdinen pean kopiak mailegutan ere utz ditzakezu, eta kopiak jendaurrean erakutsi ere bai."
-
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:176
-msgid "3. COPYING IN QUANTITY"
-msgstr "3. KANTITATE HANDIAK KOPIATZEA"
+msgstr "<_:link-1/> edozein euskarritan kopiatu eta banatu dezakezu, komertzialki zein ez-komertzialki, baldin eta lizentzia hau, copyright-oharrak eta Dokumentuari lizentzia hau aplikatzen zaiola adierazten duen lizentzia-oharra jartzen bazaie kopia guztiei, eta Lizentzia honi beste inolako baldintzarik gehitzen ez badiozu. Egiten edo banatzen dituzun kopietan ezin da erabili irakurketa edo kopiak egitea eragozten edo kontrolatzen duen inolako baliabide teknikorik. Nolanahi ere, kopiak egitearen truke ordaina jasotzea onartzen da. Kopia asko banatzen baduzu (hurrengo atalean zehazten da kopurua), <_:link-2/>-eko baldintzak ere bete behar dituzu."
 
 #. (itstool) path: sect1/para
 #: C/fdl-appendix.xml:177
@@ -3654,14 +4397,6 @@ msgid ""
 "covers, as long as they preserve the title of the <_:link-3/> and satisfy "
 "these conditions, can be treated as verbatim copying in other respects."
 msgstr "<_:link-1/> dokumentuaren 100 kopia baino gehiago argitaratzen badituzu, eta Dokumentuaren lizentzia-oharrak <_:link-2/> behar badu, kopiei nahitaez jarri behar dizkiezu argi eta garbi irakurtzen diren Azaleko testu hauek: aurreko azaleko testuak aurreko azalean, eta Atzeko azaleko testuak atzeko azalean. Bi azalek modu argi eta irakurgarrian identifikatu behar zaituzte kopia horien argitaratzaile gisa. Aurreko azalak titulu osoa izan behar du, eta tituluaren hitz guztiak maila berdinean izan behar dute nabarmenak eta ikusteko modukoak. Horrez gainera, beste material batzuk ere gehi ditzakezu azaletan. Azaletara mugatutako aldaketekin egindako kopiak, <_:link-3/> dokumentuaren titulua mantentzen bada eta baldintza horiek betez egiten badira, kopia literaltzat jo daiteke beste alderdi batzuei dagokienez."
-
-#. (itstool) path: sect1/para
-#: C/fdl-appendix.xml:195
-msgid ""
-"If the required texts for either cover are too voluminous to fit legibly, "
-"you should put the first ones listed (as many as fit reasonably) on the "
-"actual cover, and continue the rest onto adjacent pages."
-msgstr "Azaletan jarri beharreko testuak luzeegiak badira modu irakurgarrian ipintzeko, zerrendako lehenak jarri behar dituzu azalean bertan (sartzen diren guztiak), eta hurrengo orrietan jarraitu besteekin."
 
 #. (itstool) path: sect1/para
 #: C/fdl-appendix.xml:202
@@ -3688,11 +4423,6 @@ msgid ""
 "them a chance to provide you with an updated version of the Document."
 msgstr "Bestalde, <_:link-1/> dokumentuaren kopiak kantitate handian birbanatzen hasi aurretik, autoreekin harremanetan jar zaitezen eskatzen zaizu, behartu gabe, Dokumentuaren bertsio eguneratua eman ahal izan diezazuten."
 
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:231
-msgid "4. MODIFICATIONS"
-msgstr "4. ALDAKETAK"
-
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:236
 msgid "2"
@@ -3714,11 +4444,6 @@ msgid ""
 "addition, you must do these things in the Modified Version:"
 msgstr "<_:link-2/> dokumentuaren <_:link-1/> kopiatu eta banatu dezakezu baldin eta hemen goiko <_:link-3/> eta <_:link-4/> ataletako baldintzak betetzen badituzu, kontuan izanik betiere Bertsio aldatua Lizentzia honen pean banatu behar duzula, Bertsio aldatua izanik Dokumentuaren funtzioa beteko duena, eta, beraz, Bertsio aldatua banatzeko edo aldatzeko baimena eman behar diozula kopia bat duen edonori. Horrez gainera, honako hauek egin behar dituzu Bertsio Aldatuan:"
 
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:248
-msgid "A"
-msgstr "A"
-
 #. (itstool) path: formalpara/para
 #: C/fdl-appendix.xml:249
 msgid ""
@@ -3729,11 +4454,6 @@ msgid ""
 "that version gives permission."
 msgstr "<_:link-1/> izenburuan (eta azaletan, azalik badu) <_:link-2/> eta aurreko bertsioena ez den beste edozein titulu bat erabili behar duzu (aurreko bertsiorik badago, Dokumentuaren Historiaren atalean zerrendatuta egongo da). Aurreko bertsio horietako baten titulu bera erabil dezakezu, baldin eta jatorrizko argitaratzaileak horretarako baimena ematen badu."
 
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:264
-msgid "B"
-msgstr "B"
-
 #. (itstool) path: formalpara/para
 #: C/fdl-appendix.xml:265
 msgid ""
@@ -3743,11 +4463,6 @@ msgid ""
 "principal authors, if it has less than five)."
 msgstr ""
 
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:279
-msgid "C"
-msgstr "C"
-
 #. (itstool) path: formalpara/para
 #: C/fdl-appendix.xml:280
 msgid ""
@@ -3755,32 +4470,10 @@ msgid ""
 "the publisher."
 msgstr "<_:link-1/> titulu-orrian <_:link-2/> bertsio aldatuaren argitaratzailearen izena jarri behar duzu, argitaratzaile gisa."
 
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:291
-msgid "D"
-msgstr "D"
-
 #. (itstool) path: formalpara/para
 #: C/fdl-appendix.xml:292
 msgid "Preserve all the copyright notices of the <_:link-1/>."
 msgstr "<_:link-1/> dokumentuaren copyright-ohar guztiak gorde behar dituzu."
-
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:301
-msgid "E"
-msgstr "E"
-
-#. (itstool) path: formalpara/para
-#: C/fdl-appendix.xml:302
-msgid ""
-"Add an appropriate copyright notice for your modifications adjacent to the "
-"other copyright notices."
-msgstr "Zure aldaketei dagokien copyright-oharra gehitu behar duzu beste copyright-oharren ondoan."
-
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:311
-msgid "F"
-msgstr "F"
 
 #. (itstool) path: formalpara/para
 #: C/fdl-appendix.xml:312
@@ -3788,12 +4481,7 @@ msgid ""
 "Include, immediately after the copyright notices, a license notice giving "
 "the public permission to use the <_:link-1/> under the terms of this "
 "License, in the form shown in the Addendum below."
-msgstr "Copyright-oharren jarraian, lizentzia-ohar bat ipini behar duzu, jendeari baimena emateko <_:link-1/> bertsio aldatua erabil dezan Lizentzia horren baldintzen pean, beheko Eranskinean azaltzen den bezala."
-
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:324
-msgid "G"
-msgstr "G"
+msgstr "Copyright-oharren jarraian, lizentzia-ohar bat ipini behar duzu, jendeari baimena emateko <_:link-1/> bertsio aldatua erabil dezan Lizentzia horren baldintzen pean, beheko eranskinean azaltzen den bezala."
 
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:330
@@ -3806,21 +4494,6 @@ msgid ""
 "Preserve in that license notice the full lists of <_:link-1/> and required "
 "<_:link-2/> given in the <_:link-3/> license notice."
 msgstr "Lizentzia-ohar horretan <_:link-3/> lizentzia-oharrean adierazitako <_:link-1/> eta jarri beharreko <_:link-2/> guztien zerrenda gorde behar duzu."
-
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:337
-msgid "H"
-msgstr "H"
-
-#. (itstool) path: formalpara/para
-#: C/fdl-appendix.xml:338
-msgid "Include an unaltered copy of this License."
-msgstr "Lizentzia honen kopia ere, aldaketarik gabe jarri behar duzu."
-
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:346
-msgid "I"
-msgstr "I"
 
 #. (itstool) path: para/quote
 #: C/fdl-appendix.xml:348 C/fdl-appendix.xml:353 C/fdl-appendix.xml:372
@@ -3837,12 +4510,7 @@ msgid ""
 "<_:quote-4/> in the <_:link-5/>, create one stating the title, year, "
 "authors, and publisher of the Document as given on its Title Page, then add "
 "an item describing the Modified Version as stated in the previous sentence."
-msgstr ""
-
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:365
-msgid "J"
-msgstr "J"
+msgstr "<_:quote-1/> izeneko atala gorde behar duzu, baita bere titulua ere, eta gutxienez <_:link-2/>ren izenburua, urtea, autore berriak eta argitaratzailea aipatuko dituen elementu bat gehitu behar diozu, <_:link-3/>n agertzen den bezala. <_:quote-4/> izeneko atalik ez badago <_:link-5/>n, zeuk sortu beharko duzu, Dokumentuaren titulua, urtea, autoreak eta argitaratzailea adierazteko Dokumentuaren Titulu-orrian agertzen den bezala, eta, gainera, Bertsio aldatua deskribatzeko beste elementu bat gehitu beharko duzu aurreko esaldian azaldutako moduan."
 
 #. (itstool) path: formalpara/para
 #: C/fdl-appendix.xml:366
@@ -3855,11 +4523,6 @@ msgid ""
 "itself, or if the original publisher of the version it refers to gives "
 "permission."
 msgstr ""
-
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:383
-msgid "K"
-msgstr "K"
 
 #. (itstool) path: para/quote
 #: C/fdl-appendix.xml:385 C/fdl-appendix.xml:509
@@ -3879,11 +4542,6 @@ msgid ""
 "contributor acknowledgements and/or dedications given therein."
 msgstr "<_:quote-1/> edo <_:quote-2/> izeneko edozein ataletan, atalaren titulua gorde behar da, eta ataleko eskertza edota eskaintza bakoitzean egileak darabilen gai eta tonua errespetatu behar dira."
 
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:396
-msgid "L"
-msgstr "L"
-
 #. (itstool) path: formalpara/para
 #: C/fdl-appendix.xml:397
 msgid ""
@@ -3891,11 +4549,6 @@ msgid ""
 "in their titles. Section numbers or the equivalent are not considered part "
 "of the section titles."
 msgstr "Mantendu <_:link-1/> guztiak hemen: <_:link-2/>. Ez aldatu haien testuak eta izenburuak. Atal-zenbakiak edo baliokideak ez dira hartzen atal-izenburuen partetzat."
-
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:409
-msgid "M"
-msgstr "M"
 
 #. (itstool) path: para/quote
 #: C/fdl-appendix.xml:412 C/fdl-appendix.xml:424 C/fdl-appendix.xml:445
@@ -3909,11 +4562,6 @@ msgid ""
 "in the <_:link-2/>."
 msgstr "Ezabatu <_:quote-1/> izenburua duen edozein atal. Atal hori ezin da sartu hemen: <_:link-2/>."
 
-#. (itstool) path: formalpara/title
-#: C/fdl-appendix.xml:421
-msgid "N"
-msgstr "N"
-
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:425
 msgid "Invariant Section"
@@ -3924,7 +4572,7 @@ msgstr "Atal aldaezina"
 msgid ""
 "Do not retitle any existing section as <_:quote-1/> or to conflict in title "
 "with any <_:link-2/>."
-msgstr ""
+msgstr "Ez aldatu lehendik dauden atalen titulua <_:quote-1/> edo beste edozein <_:link-2/>rekin gatazkan egon daitekeen bat erabiliz."
 
 #. (itstool) path: sect1/para
 #: C/fdl-appendix.xml:432
@@ -3944,7 +4592,7 @@ msgid ""
 "but endorsements of your <_:link-2/> by various parties--for example, "
 "statements of peer review or that the text has been approved by an "
 "organization as the authoritative definition of a standard."
-msgstr ""
+msgstr " <_:quote-1/> titulua duen atala gehi dezakezu, baldin eta zure <_:link-2/>ri buruz alderdiek emandako oniritziak soilik biltzen badira, eta ez beste ezer --adibidez, adituek egindako ikuskatzea edo erakunde batek testua estandartzat onartu duela, eta abar--."
 
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:455
@@ -3975,12 +4623,7 @@ msgid ""
 "The author(s) and publisher(s) of the <_:link-1/> do not by this License "
 "give permission to use their names for publicity for or to assert or imply "
 "endorsement of any <_:link-2/>."
-msgstr ""
-
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:480
-msgid "5. COMBINING DOCUMENTS"
-msgstr "5. DOKUMENTUAK KONBINATZEA"
+msgstr "Lizentzia honen bidez <_:link-1/>ren egileek eta argitaratzaileek ez dute baimenik ematen haien izenak publizitatean erabiltzeko edo <_:link-2/>ren oniritzia eragiteko edo adierazteko"
 
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:484 C/fdl-appendix.xml:566
@@ -3995,7 +4638,7 @@ msgid ""
 "provided that you include in the combination all of the <_:link-3/> of all "
 "of the original documents, unmodified, and list them all as Invariant "
 "Sections of your combined work in its license notice."
-msgstr ""
+msgstr "Lizentzia honen pean argitaratutako beste dokumentu batzuekin konbina dezakezu <_:link-1/>, goian <_:link-2/> atalean  biltzen diren baldintzak betetzen badituzu eta bateratzean jatorrizko dokumentuen <_:link-3/> guztiak sartzen badituzu aldatu gabe eta guztiak 'Atal aldaezin' gisa zerrendatuta zure lan konbinatuaren lizentzia-oharrean."
 
 #. (itstool) path: sect1/para
 #: C/fdl-appendix.xml:492
@@ -4024,11 +4667,6 @@ msgid ""
 "entitled <_:quote-4/>. You must delete all sections entitled <_:quote-5/>"
 msgstr ""
 
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:516
-msgid "6. COLLECTIONS OF DOCUMENTS"
-msgstr "6. DOKUMENTU-BILDUMAK"
-
 #. (itstool) path: sect1/para
 #: C/fdl-appendix.xml:517
 msgid ""
@@ -4038,20 +4676,6 @@ msgid ""
 "collection, provided that you follow the rules of this License for verbatim "
 "copying of each of the documents in all other respects."
 msgstr ""
-
-#. (itstool) path: sect1/para
-#: C/fdl-appendix.xml:527
-msgid ""
-"You may extract a single document from such a collection, and distribute it "
-"individually under this License, provided you insert a copy of this License "
-"into the extracted document, and follow this License in all other respects "
-"regarding verbatim copying of that document."
-msgstr "Bilduma horretatik dokumentu bat atera eta banaka banatu dezakezu Lizentzia honen pean, baldin eta ateratako dokumentuari Lizentziaren kopia bat jartzen badiozu, eta kopia literalei dagokienez Lizentziaren beste alderdi guztiak betetzen badituzu."
-
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:537
-msgid "7. AGGREGATION WITH INDEPENDENT WORKS"
-msgstr "7. LAN INDEPENDENTEAK GAINERATZEA"
 
 #. (itstool) path: para/quote
 #: C/fdl-appendix.xml:546
@@ -4080,11 +4704,6 @@ msgid ""
 "Otherwise they must appear on covers around the whole aggregate."
 msgstr ""
 
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:561
-msgid "8. TRANSLATION"
-msgstr "8. ITZULPENA"
-
 #. (itstool) path: sect1/para
 #: C/fdl-appendix.xml:562
 msgid ""
@@ -4099,11 +4718,6 @@ msgid ""
 "the original English version will prevail."
 msgstr ""
 
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:580
-msgid "9. TERMINATION"
-msgstr "9. AMAIERA"
-
 #. (itstool) path: sect1/para
 #: C/fdl-appendix.xml:581
 msgid ""
@@ -4114,11 +4728,6 @@ msgid ""
 "have received copies, or rights, from you under this License will not have "
 "their licenses terminated so long as such parties remain in full compliance."
 msgstr ""
-
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:594
-msgid "10. FUTURE REVISIONS OF THIS LICENSE"
-msgstr "10. LIZENTZIA HONEN ETORKIZUNEKO BERRIKUSPENAK"
 
 #. (itstool) path: para/ulink
 #: C/fdl-appendix.xml:597
@@ -4155,24 +4764,6 @@ msgid ""
 "Document does not specify a version number of this License, you may choose "
 "any version ever published (not as a draft) by the Free Software Foundation."
 msgstr ""
-
-#. (itstool) path: sect1/title
-#: C/fdl-appendix.xml:621
-msgid "Addendum"
-msgstr "Eranskina"
-
-#. (itstool) path: sect1/para
-#: C/fdl-appendix.xml:622
-msgid ""
-"To use this License in a document you have written, include a copy of the "
-"License in the document and put the following copyright and license notices "
-"just after the title page:"
-msgstr "Zuk idatzitako dokumentu batean Lizentzia hau erabiltzeko, jar ezazu Lizentziaren kopia bat dokumentuan, eta titulu-orriaren jarraian, berriz, copyrighta eta lizentzia-ohar hauek:"
-
-#. (itstool) path: blockquote/para
-#: C/fdl-appendix.xml:629
-msgid "Copyright YEAR YOUR NAME."
-msgstr "Copyright URTEA ZURE IZENA."
 
 #. (itstool) path: para/link
 #: C/fdl-appendix.xml:639 C/fdl-appendix.xml:651
@@ -4216,7 +4807,7 @@ msgid ""
 "If you have no <_:link-1/>, write <_:quote-2/> instead of saying which ones "
 "are invariant. If you have no <_:link-3/>, write <_:quote-4/> instead of "
 "<_:quote-5/>; likewise for <_:link-6/>."
-msgstr ""
+msgstr "Ez baduzu <_:link-1/>, idatzi <_:quote-2/> aldaezinak zein diren adierazi beharrean. Ez baduzu <_:link-3/>, <_:quote-5/> ordez idatzi <_:quote-4/>, eta gauza bera <_:link-6/>rekin."
 
 #. (itstool) path: para/ulink
 #: C/fdl-appendix.xml:661
@@ -4229,724 +4820,4 @@ msgid ""
 "If your document contains nontrivial examples of program code, we recommend "
 "releasing these examples in parallel under your choice of free software "
 "license, such as the <_:ulink-1/>, to permit their use in free software."
-msgstr ""
-
-#~ msgid "<year>2000</year><holder>Free Software Foundation, Inc.</holder>"
-#~ msgstr "<year>2000</year><holder>Free Software Foundation, Inc.</holder>"
-
-#, no-wrap
-#~ msgid ""
-#~ "Free Software Foundation, Inc. <street>51 Franklin Street, \n"
-#~ "        Suite 330</street>, <city>Boston</city>, <state>MA</state>  \n"
-#~ "        <postcode>02110-1301</postcode>  <country>USA</country>"
-#~ msgstr ""
-#~ "Free Software Foundation, Inc. <street>51 Franklin Street, \n"
-#~ "        Suite 330</street>, <city>Boston</city>, <state>MA</state>  \n"
-#~ "        <postcode>02110-1301</postcode>  <country>USA</country>"
-
-#~ msgid ""
-#~ "The purpose of this License is to make a manual, textbook, or other "
-#~ "written document <quote>free</quote> in the sense of freedom: to assure "
-#~ "everyone the effective freedom to copy and redistribute it, with or "
-#~ "without modifying it, either commercially or noncommercially. "
-#~ "Secondarily, this License preserves for the author and publisher a way to "
-#~ "get credit for their work, while not being considered responsible for "
-#~ "modifications made by others."
-#~ msgstr ""
-#~ "Lizentzia honen xedea da eskuliburu bat, testuliburu bat edo bestelako "
-#~ "edozein dokumentu idatzi <quote>libre</quote> egitea askatasunaren "
-#~ "zentzuan: edonori ziurtatzea kopiatzeko eta birbanatzeko benetako "
-#~ "askatasuna, aldatuta zein aldatu gabe, eta komertzialki zein ez-"
-#~ "komertzialki. Bestalde, Lizentziaren bidez autoreei eta argitaratzaileei "
-#~ "euren lana aitortzen zaie, eta ez dira beste batzuk egindako aldaketen "
-#~ "erantzule."
-
-#~ msgid ""
-#~ "This License is a kind of <quote>copyleft</quote>, which means that "
-#~ "derivative works of the document must themselves be free in the same "
-#~ "sense. It complements the GNU General Public License, which is a copyleft "
-#~ "license designed for free software."
-#~ msgstr ""
-#~ "Lizentzia hau <quote>copyleft</quote> modukoa da, hau da, dokumentu "
-#~ "honetatik eratorritako lan guztiek ere libreak izan behar dute zentzu "
-#~ "berean. GNU Lizentzia Publiko Orokorra (software librearentzat "
-#~ "diseinatutako \"copyleft\" lizentzia) osatzen du."
-
-#~ msgid ""
-#~ "This License applies to any manual or other work that contains a notice "
-#~ "placed by the copyright holder saying it can be distributed under the "
-#~ "terms of this License. The <quote>Document</quote>, below, refers to any "
-#~ "such manual or work. Any member of the public is a licensee, and is "
-#~ "addressed as <quote>you</quote>."
-#~ msgstr ""
-#~ "Eskuliburu edo bestelako lan bati Lizentzia honen baldintzen pean bana "
-#~ "daitekeela adierazten duen oharra jarri baldin badio egile-eskubideen "
-#~ "jabeak, eskuliburu edo lan horri lizentzia hau aplikatuko zaio. Hemendik "
-#~ "aurrera Dokumentua aipatzen denean, horrelako eskuliburu edo lanei egiten "
-#~ "die erreferentzia. Publikoko edonor da lizentziaren hartzaile, eta "
-#~ "<quote>zu</quote> bidez adierazten da."
-
-#~ msgid ""
-#~ "A <quote>Modified Version</quote> of the Document means any work "
-#~ "containing the Document or a portion of it, either copied verbatim, or "
-#~ "with modifications and/or translated into another language."
-#~ msgstr ""
-#~ "Dokumentuaren <quote>Bertsio aldatua</quote> esaten denean, Dokumentu hau "
-#~ "osorik edo zati batean biltzen duen edozein lan adierazten da, hau da, "
-#~ "kopia literala, aldaketak dituena edo beste hizkuntza batera itzulitakoa."
-
-#~ msgid ""
-#~ "A <quote>Secondary Section</quote> is a named appendix or a front-matter "
-#~ "section of the <link linkend=\"fdl-document\">Document</link> that deals "
-#~ "exclusively with the relationship of the publishers or authors of the "
-#~ "Document to the Document's overall subject (or to related matters) and "
-#~ "contains nothing that could fall directly within that overall subject. "
-#~ "(For example, if the Document is in part a textbook of mathematics, a "
-#~ "Secondary Section may not explain any mathematics.) The relationship "
-#~ "could be a matter of historical connection with the subject or with "
-#~ "related matters, or of legal, commercial, philosophical, ethical or "
-#~ "political position regarding them."
-#~ msgstr ""
-#~ "<quote>Atal sekundarioa</quote> <link linkend=\"fdl-document\">Dokumentu</"
-#~ "link>aren eranskin izenduna edo gai nagusiaren aurreko hasierako atala "
-#~ "da, eta Dokumentuaren argitaratzaileek edo autoreek Dokumentuaren gai "
-#~ "nagusiarekiko (edo gai horrekin zerikusia duten gaiekiko) duten "
-#~ "erlazioari buruzkoa da soil-soilik. Atal sekundarioan ez da agertzen "
-#~ "zuzenean gai nagusiari dagokion ezer. (Adibidez, Dokumentua matematikako "
-#~ "eskuliburu bat bada, Atal sekundarioak ez du matematikarik azalduko.) Gai "
-#~ "nagusiarekin edo harekin zerikusia duten gaiekin duen harremana, konexio "
-#~ "historikoa izan liteke, edo haien ikuspegi legal, komertzial, filosofiko, "
-#~ "etiko edo politikoa."
-
-#~ msgid ""
-#~ "The <quote>Invariant Sections</quote> are certain <link linkend=\"fdl-"
-#~ "secondary\"> Secondary Sections</link> whose titles are designated, as "
-#~ "being those of Invariant Sections, in the notice that says that the <link "
-#~ "linkend=\"fdl-document\">Document</link> is released under this License."
-#~ msgstr ""
-#~ "<quote>Atal aldaezinak</quote> <link  linkend=\"fdl-secondary\">Atal "
-#~ "sekundario</link> jakin batzuk dira; <link linkend=\"fdl-"
-#~ "document\">Dokumentua</link> Lizentzia honen baldintzen pean argitaratzen "
-#~ "dela esaten duen oharrean zehazten dira Atal aldaezinen izenburuak."
-
-#~ msgid ""
-#~ "The <quote>Cover Texts</quote> are certain short passages of text that "
-#~ "are listed, as Front-Cover Texts or Back-Cover Texts, in the notice that "
-#~ "says that the <link linkend=\"fdl-document\">Document</link> is released "
-#~ "under this License."
-#~ msgstr ""
-#~ "<quote>Azaleko testuak</quote> testu zati laburrak dira eta Aurreko "
-#~ "azaleko testu edo Atzeko azaleko testu gisa aipatzen dira <link "
-#~ "linkend=\"fdl-document\">Dokumentua</link> Lizentzia honen pean "
-#~ "argitaratzen dela dioen oharrean."
-
-#~ msgid ""
-#~ "A <quote>Transparent</quote> copy of the <link linkend=\"fdl-document\"> "
-#~ "Document</link> means a machine-readable copy, represented in a format "
-#~ "whose specification is available to the general public, whose contents "
-#~ "can be viewed and edited directly and straightforwardly with generic text "
-#~ "editors or (for images composed of pixels) generic paint programs or (for "
-#~ "drawings) some widely available drawing editor, and that is suitable for "
-#~ "input to text formatters or for automatic translation to a variety of "
-#~ "formats suitable for input to text formatters. A copy made in an "
-#~ "otherwise Transparent file format whose markup has been designed to "
-#~ "thwart or discourage subsequent modification by readers is not "
-#~ "Transparent. A copy that is not <quote>Transparent</quote> is called "
-#~ "<quote>Opaque</quote>."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-doument\">Dokumentu</link>aren kopia <quote>gardena</"
-#~ "quote> makina bidez irakurtzeko moduko kopia da eta, gainera, publiko "
-#~ "orokorrak erabiltzeko moduko formatuduna, zuzenean testu-editore "
-#~ "arruntekin ikusi eta edita daitekeena, edo, pixeletan osatutako irudia "
-#~ "bada, pintatzeko editore orokorrekin editatzeko modukoa edo, marrazkia "
-#~ "bada, marrazki-editore oso erabilgarriekin editatzeko modukoa; horrez "
-#~ "gain, testu-formateatzaileetan sargai edo input gisa erabil daitekeena, "
-#~ "edo testu-formateatzaileek sargai gisa onartzen duten formatuetako batera "
-#~ "automatikoki itzul daitekeena. Beste era bateko fitxategi-formatu "
-#~ "Gardenean egindako kopia, irakurleek aldaketak egiteko eragozpenak eta "
-#~ "trabak jartzeko diseinatutako marka-sistema duena, ez da Gardena. "
-#~ "<quote>Gardena</quote> ez den kopiari <quote>opako</quote> deitzen zaio."
-
-#~ msgid ""
-#~ "The <quote>Title Page</quote> means, for a printed book, the title page "
-#~ "itself, plus such following pages as are needed to hold, legibly, the "
-#~ "material this License requires to appear in the title page. For works in "
-#~ "formats which do not have any title page as such, <quote>Title Page</"
-#~ "quote> means the text near the most prominent appearance of the work's "
-#~ "title, preceding the beginning of the body of the text."
-#~ msgstr ""
-#~ "<quote>Titulu-orriak</quote> esan nahi duena zera da: inprimatutako "
-#~ "liburu bati dagokionez, titulu-orria bera eta Lizentzia honek titulu-"
-#~ "orrian agertzera behartzen duen materiala modu irakurgarrian biltzeko "
-#~ "behar diren orriak. Berez titulu-orririk ez duten formatuetan egindako "
-#~ "lanetan, <quote>Titulu-orriak</quote> esan nahi duena da, testuaren "
-#~ "gorputza hasi aurretik, gehien nabarmenduta agertzen den lanaren "
-#~ "tituluaren ondoan agertzen den testua."
-
-#~ msgid ""
-#~ "You may copy and distribute the <link linkend=\"fdl-document\">Document</"
-#~ "link> in any medium, either commercially or noncommercially, provided "
-#~ "that this License, the copyright notices, and the license notice saying "
-#~ "this License applies to the Document are reproduced in all copies, and "
-#~ "that you add no other conditions whatsoever to those of this License. You "
-#~ "may not use technical measures to obstruct or control the reading or "
-#~ "further copying of the copies you make or distribute. However, you may "
-#~ "accept compensation in exchange for copies. If you distribute a large "
-#~ "enough number of copies you must also follow the conditions in <link "
-#~ "linkend=\"fdl-section3\">section 3</link>."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-document\">Dokumentua</link> edozein euskarritan "
-#~ "kopiatu eta banatu dezakezu, komertzialki zein ez-komertzialki, baldin "
-#~ "eta Lizentzia hau, copyright-oharrak eta Dokumentuari lizentzia hau "
-#~ "aplikatzen zaiola adierazten duen lizentzia-oharra jartzen bazaie kopia "
-#~ "guztiei, eta Lizentzia honi beste inolako baldintzarik gehitzen ez "
-#~ "badiozu. Egiten edo banatzen dituzun kopietan ezin da erabili irakurketa "
-#~ "edo kopiak egitea eragozten edo kontrolatzen duen inolako baliabide "
-#~ "teknikorik. Nolanahi ere, kopiak egitearen truke ordaina jasotzea "
-#~ "onartzen da. Kopia asko banatzen baduzu (hurrengo atalean zehazten da "
-#~ "kopurua), <link linkend=\"fdl-section3\">3. ataleko</link> baldintzak ere "
-#~ "bete behar dituzu."
-
-#~ msgid ""
-#~ "If you publish printed copies of the <link linkend=\"fdl-"
-#~ "document\">Document</link> numbering more than 100, and the Document's "
-#~ "license notice requires <link linkend=\"fdl-cover-texts\">Cover Texts</"
-#~ "link>, you must enclose the copies in covers that carry, clearly and "
-#~ "legibly, all these Cover Texts: Front-Cover Texts on the front cover, and "
-#~ "Back-Cover Texts on the back cover. Both covers must also clearly and "
-#~ "legibly identify you as the publisher of these copies. The front cover "
-#~ "must present the full title with all words of the title equally prominent "
-#~ "and visible. You may add other material on the covers in addition. "
-#~ "Copying with changes limited to the covers, as long as they preserve the "
-#~ "title of the <link linkend=\"fdl-document\">Document</link> and satisfy "
-#~ "these conditions, can be treated as verbatim copying in other respects."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-document\">Dokumentu</link>aren 100 kopia baino "
-#~ "gehiago argitaratzen badituzu, eta Dokumentuaren lizentzia-oharrak <link "
-#~ "linkend=\"fdl-cover-texts\">Azaleko testuak</link> behar baditu, kopiei "
-#~ "nahitaez jarri behar dizkiezu argi eta garbi irakurtzen diren Azaleko "
-#~ "testu hauek: aurreko azaleko testuak aurreko azalean, eta Atzeko azaleko "
-#~ "testuak atzeko azalean. Bi azalek modu argi eta irakurgarrian "
-#~ "identifikatu behar zaituzte kopia horien argitaratzaile gisa. Aurreko "
-#~ "azalak titulu osoa izan behar du, eta tituluaren hitz guztiak maila "
-#~ "berdinean izan behar dute nabarmenak eta ikusteko modukoak. Horrez "
-#~ "gainera, beste material batzuk ere gehi ditzakezu azaletan. Azaletara "
-#~ "mugatutako aldaketekin egindako kopiak, <link linkend=\"fdl-"
-#~ "document\">Dokumentu</link>aren titulua mantentzen bada eta baldintza "
-#~ "horiek betez egiten badira, kopia literaltzat jo daiteke beste alderdi "
-#~ "batzuei dagokienez."
-
-#~ msgid ""
-#~ "If you publish or distribute <link linkend=\"fdl-transparent\">Opaque</"
-#~ "link> copies of the <link linkend=\"fdl-document\">Document</link> "
-#~ "numbering more than 100, you must either include a machine-readable <link "
-#~ "linkend=\"fdl-transparent\">Transparent</link> copy along with each "
-#~ "Opaque copy, or state in or with each Opaque copy a publicly-accessible "
-#~ "computer-network location containing a complete Transparent copy of the "
-#~ "Document, free of added material, which the general network-using public "
-#~ "has access to download anonymously at no charge using public-standard "
-#~ "network protocols. If you use the latter option, you must take reasonably "
-#~ "prudent steps, when you begin distribution of Opaque copies in quantity, "
-#~ "to ensure that this Transparent copy will remain thus accessible at the "
-#~ "stated location until at least one year after the last time you "
-#~ "distribute an Opaque copy (directly or through your agents or retailers) "
-#~ "of that edition to the public."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-document\">Dokumentu</link>aren 100 kopia <link "
-#~ "linkend=\"fdl-transparent\">Opako</link> argitaratzen edo banatzen "
-#~ "badituzu, kopia Opako bakoitzarekin batera makinaz irakurtzeko moduko "
-#~ "kopia <link linkend=\"fdl-transparent\">Garden</link> bat eman behar "
-#~ "duzu, edo bestela, kopia Opako bakoitzean edo bakoitzarekin batera "
-#~ "ordenagailu-sare bateko helbide bat adierazi beharko duzu, edonork "
-#~ "libreki atzi dezakeena eta Dokumentuaren kopia Garden osoa daukana, "
-#~ "gehitutako materialik gabe, sare-erabiltzaile arruntak anonimoki "
-#~ "deskargatu ahal izateko doan eta sare-protokolo estandar publikoen bidez. "
-#~ "Azken aukeraren bidetik jotzen baduzu, zentzuz eta zuhur jokatu behar "
-#~ "duzu kopia Opako asko banatzen hasten zarenean, kopia Garden hori "
-#~ "adierazitako kokalekuan urtebetean gutxienez erabilgarri eta atzigarri "
-#~ "egongo dela segurtatzeko zuk edizio horren azken kopia Opakoa (zuzenean "
-#~ "edo zure agente edo xehekarien bidez) publikoari banatzen diozunetik "
-#~ "kontatzen hasita."
-
-#~ msgid ""
-#~ "It is requested, but not required, that you contact the authors of the "
-#~ "<link linkend=\"fdl-document\">Document</link> well before redistributing "
-#~ "any large number of copies, to give them a chance to provide you with an "
-#~ "updated version of the Document."
-#~ msgstr ""
-#~ "Bestalde, <link linkend=\"fdl-document\">Dokumentu</link>aren kopiak "
-#~ "kantitate handian birbanatzen hasi aurretik, autoreekin harremanetan jar "
-#~ "zaitezen eskatzen zaizu, behartu gabe, Dokumentuaren bertsio eguneratua "
-#~ "eman ahal izan diezazuten."
-
-#~ msgid ""
-#~ "You may copy and distribute a <link linkend=\"fdl-modified\">Modified "
-#~ "Version</link> of the <link linkend=\"fdl-document\">Document</link> "
-#~ "under the conditions of sections <link linkend=\"fdl-section2\">2</link> "
-#~ "and <link linkend=\"fdl-section3\">3</link> above, provided that you "
-#~ "release the Modified Version under precisely this License, with the "
-#~ "Modified Version filling the role of the Document, thus licensing "
-#~ "distribution and modification of the Modified Version to whoever "
-#~ "possesses a copy of it. In addition, you must do these things in the "
-#~ "Modified Version:"
-#~ msgstr ""
-#~ "<link linkend=\"fdl-document\">Dokumentu</link>aren <link linkend=\"fdl-"
-#~ "modified\">Bertsio aldatua</link> kopiatu eta banatu dezakezu baldin eta "
-#~ "hemen goiko <link linkend=\"fdl-section2\">2</link> eta <link "
-#~ "linkend=\"fdl-section3\">3</link> ataletako baldintzak betetzen badituzu, "
-#~ "kontuan izanik betiere Bertsio aldatua Lizentzia honen pean banatu behar "
-#~ "duzula, Bertsio aldatua izanik Dokumentuaren funtzioa beteko duena, eta, "
-#~ "beraz, Bertsio aldatua banatzeko edo aldatzeko baimena eman behar diozula "
-#~ "kopia bat duen edonori. Horrez gainera, honako hauek egin behar dituzu "
-#~ "Bertsio Aldatuan:"
-
-#~ msgid ""
-#~ "Use in the <link linkend=\"fdl-title-page\">Title Page</link> (and on the "
-#~ "covers, if any) a title distinct from that of the <link linkend=\"fdl-"
-#~ "document\">Document</link>, and from those of previous versions (which "
-#~ "should, if there were any, be listed in the History section of the "
-#~ "Document). You may use the same title as a previous version if the "
-#~ "original publisher of that version gives permission."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-title-page\">Titulu-orri</link>an (eta azaletan, "
-#~ "azalik badu) <link linkend=\"fdl-document\">Dokumentu</link>arena eta "
-#~ "aurreko bertsioena ez den beste edozein titulu bat erabili behar duzu "
-#~ "(aurreko bertsiorik badago, Dokumentuaren Historiaren atalean "
-#~ "zerrendatuta egongo da). Aurreko bertsio horietako baten titulu bera "
-#~ "erabil dezakezu, baldin eta jatorrizko argitaratzaileak horretarako "
-#~ "baimena ematen badu."
-
-#~ msgid ""
-#~ "List on the <link linkend=\"fdl-title-page\">Title Page</link>, as "
-#~ "authors, one or more persons or entities responsible for authorship of "
-#~ "the modifications in the <link linkend=\"fdl-modified\">Modified Version</"
-#~ "link>, together with at least five of the principal authors of the <link "
-#~ "linkend=\"fdl-document\">Document</link> (all of its principal authors, "
-#~ "if it has less than five)."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-title-page\">Titulu-orri</link>an, autore gisa, <link "
-#~ "linkend=\"fdl-modified\">Bertsio aldatu</link>an aldaketak egin dituen "
-#~ "pertsona edo erakunde baten edo gehiagoren izena jarri behar duzu, eta, "
-#~ "horrekin batera, <link linkend=\"fdl-document\">Dokumentu</link>aren bost "
-#~ "egile nagusien izena gutxienez (eta bost baino gutxiago badira, guztiena)."
-
-#~ msgid ""
-#~ "State on the <link linkend=\"fdl-title-page\">Title Page</link> the name "
-#~ "of the publisher of the <link linkend=\"fdl-modified\">Modified Version</"
-#~ "link>, as the publisher."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-title-page\">Titulu-orri</link>an <link  "
-#~ "linkend=\"fdl-modified\">Bertsio aldatu</link>aren argitaratzailearen "
-#~ "izena jarri behar duzu, argitaratzaile gisa."
-
-#~ msgid ""
-#~ "Preserve all the copyright notices of the <link linkend=\"fdl-"
-#~ "document\">Document</link>."
-#~ msgstr ""
-#~ "<link  linkend=\"fdl-document\">Dokumentu</link>aren copyright-ohar "
-#~ "guztiak gorde behar dituzu."
-
-#~ msgid ""
-#~ "Include, immediately after the copyright notices, a license notice giving "
-#~ "the public permission to use the <link linkend=\"fdl-modified\">Modified "
-#~ "Version</link> under the terms of this License, in the form shown in the "
-#~ "Addendum below."
-#~ msgstr ""
-#~ "Copyright-oharren jarraian, lizentzia-ohar bat ipini behar duzu, jendeari "
-#~ "baimena emateko <link linkend=\"fdl-modified\">Bertsio aldatua</link> "
-#~ "erabil dezan Lizentzia horren baldintzen pean, beheko Eranskinean "
-#~ "azaltzen den bezala."
-
-#~ msgid ""
-#~ "Preserve in that license notice the full lists of <link linkend=\"fdl-"
-#~ "invariant\"> Invariant Sections</link> and required <link linkend=\"fdl-"
-#~ "cover-texts\">Cover Texts</link> given in the <link linkend=\"fdl-"
-#~ "document\">Document's</link> license notice."
-#~ msgstr ""
-#~ "Lizentzia-ohar horretan <link  linkend=\"fdl-document\">Dokumentu</"
-#~ "link>aren lizentzia-oharrean adierazitako <link  linkend=\"fdl-"
-#~ "invariant\">Atal aldaezin</link> eta jarri beharreko <link linkend=\"fdl-"
-#~ "cover-texts\">Azaleko testu</link> guztien zerrenda gorde behar duzu."
-
-#~ msgid ""
-#~ "Preserve the section entitled <quote>History</quote>, and its title, and "
-#~ "add to it an item stating at least the title, year, new authors, and "
-#~ "publisher of the <link linkend=\"fdl-modified\">Modified Version</link> "
-#~ "as given on the <link linkend=\"fdl-title-page\">Title Page</link>. If "
-#~ "there is no section entitled <quote>History</quote> in the <link "
-#~ "linkend=\"fdl-document\">Document</link>, create one stating the title, "
-#~ "year, authors, and publisher of the Document as given on its Title Page, "
-#~ "then add an item describing the Modified Version as stated in the "
-#~ "previous sentence."
-#~ msgstr ""
-#~ "<quote>Historia</quote> izeneko atala gorde behar duzu, baita bere "
-#~ "titulua ere, eta gutxienez <link linkend=\"fdl-modified\">Bertsio "
-#~ "aldatuaren</link> izenburua, urtea, autore berriak eta argitaratzailea "
-#~ "aipatuko dituen elementu bat gehitu behar diozu, <link linkend=\"fdl-"
-#~ "title-page\">Titulu-orri</link>an agertzen den bezala. <quote>Historia</"
-#~ "quote> izeneko atalik ez badago <link linkend=\"fdl-document\">Dokumentu</"
-#~ "link>an, zeuk sortu beharko duzu, Dokumentuaren titulua, urtea, autoreak "
-#~ "eta argitaratzailea adierazteko Dokumentuaren Titulu-orrian agertzen den "
-#~ "bezala, eta, gainera, Bertsio aldatua deskribatzeko beste elementu bat "
-#~ "gehitu beharko duzu aurreko esaldian azaldutako moduan."
-
-#~ msgid ""
-#~ "Preserve the network location, if any, given in the <link linkend=\"fdl-"
-#~ "document\">Document</link> for public access to a <link linkend=\"fdl-"
-#~ "transparent\">Transparent</link> copy of the Document, and likewise the "
-#~ "network locations given in the Document for previous versions it was "
-#~ "based on. These may be placed in the <quote>History</quote> section. You "
-#~ "may omit a network location for a work that was published at least four "
-#~ "years before the Document itself, or if the original publisher of the "
-#~ "version it refers to gives permission."
-#~ msgstr ""
-#~ "Dokumentuaren kopia <link linkend=\"fdl-transparent\">Gardena</link> "
-#~ "publikoki atzitzeko <link linkend=\"fdl-document\">Dokumentu</link>an "
-#~ "ematen den sare-helbidea (helbiderik ematen bada) gorde behar duzu, eta, "
-#~ "era berean, Dokumentuaren oinarri izan diren aurreko bertsioentzat ematen "
-#~ "diren sare-helbideak ere bai. Helbide horiek <quote>Historia</quote> "
-#~ "atalean sar daitezke. Sare-helbideak ez dira nahitaez jarri behar, "
-#~ "Dokumentua bera baino gutxienez lau urte lehenago argitaratutako lanari "
-#~ "dagozkionak baldin badira, edo horretarako baimena ematen badu "
-#~ "bertsioaren jatorrizko argitaratzaileak."
-
-#~ msgid ""
-#~ "In any section entitled <quote>Acknowledgements</quote> or "
-#~ "<quote>Dedications</quote>, preserve the section's title, and preserve in "
-#~ "the section all the substance and tone of each of the contributor "
-#~ "acknowledgements and/or dedications given therein."
-#~ msgstr ""
-#~ "<quote>Eskertzak</quote> edo <quote>Eskaintzak</quote> izeneko edozein "
-#~ "ataletan, atalaren titulua gorde behar da, eta ataleko eskertza edota "
-#~ "eskaintza bakoitzean egileak darabilen gai eta tonua errespetatu behar "
-#~ "dira."
-
-#~ msgid ""
-#~ "Preserve all the <link linkend=\"fdl-invariant\">Invariant Sections</"
-#~ "link> of the <link linkend=\"fdl-document\">Document</link>, unaltered in "
-#~ "their text and in their titles. Section numbers or the equivalent are not "
-#~ "considered part of the section titles."
-#~ msgstr ""
-#~ "Errespetatu <link linkend=\"fdl-document\">Dokumentu</link>aren <link "
-#~ "linkend=\"fdl-invariant\">Atal aldaezin</link> guztiak, testuak eta "
-#~ "tituluak batere aldatu gabe. Atal-zenbakiak edo haien baliokideak ez dira "
-#~ "atalaren tituluaren zatitzat hartzen."
-
-#~ msgid ""
-#~ "Delete any section entitled <quote>Endorsements</quote>. Such a section "
-#~ "may not be included in the <link linkend=\"fdl-modified\">Modified "
-#~ "Version</link>."
-#~ msgstr ""
-#~ "Ezabatu <quote>Oniritziak</quote> titulua duen edozein atal. Horrelako "
-#~ "atal bat ezin da <link linkend=\"fdl-modified\">Aldatutako bertsio</"
-#~ "link>aren barruan egon."
-
-#~ msgid ""
-#~ "Do not retitle any existing section as <quote>Endorsements</quote> or to "
-#~ "conflict in title with any <link linkend=\"fdl-invariant\">Invariant "
-#~ "Section</link>."
-#~ msgstr ""
-#~ "Lehendik dagoen atal bati ez jarri <quote>oniritziak</quote> titulua ez "
-#~ "eta <link linkend=\"fdl-invariant\">Atal aldaezin</link>en baten "
-#~ "tituluarekin gatazka sor lezakeena ere."
-
-#~ msgid ""
-#~ "If the <link linkend=\"fdl-modified\">Modified Version</link> includes "
-#~ "new front-matter sections or appendices that qualify as <link "
-#~ "linkend=\"fdl-secondary\">Secondary Sections</link> and contain no "
-#~ "material copied from the Document, you may at your option designate some "
-#~ "or all of these sections as invariant. To do this, add their titles to "
-#~ "the list of <link linkend=\"fdl-invariant\">Invariant Sections</link> in "
-#~ "the Modified Version's license notice. These titles must be distinct from "
-#~ "any other section titles."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-modified\">Bertsio aldatuak</link> gai nagusiari "
-#~ "buruzko atal berriak edo eranskinak baditu, <link linkend=\"fdl-"
-#~ "secondary\">Atal Sekundario</link> gisa agertzen direnak, eta elementu "
-#~ "horiek Dokumentutik kopiatutako materialik ez badute, atal horietako "
-#~ "batzuk edo denak aldaezin izenda ditzakezu zuk hala nahi izanez gero. "
-#~ "Horretarako, gehitu atal horien tituluak <link linkend=\"fdl-"
-#~ "invariant\">Atal aldaezin</link>en zerrendan, Bertsio aldatuaren "
-#~ "lizentzia-oharrean. Titulu horiek gainerako atalen tituluen ezberdinak "
-#~ "izan behar dute."
-
-#~ msgid ""
-#~ "You may add a section entitled <quote>Endorsements</quote>, provided it "
-#~ "contains nothing but endorsements of your <link linkend=\"fdl-"
-#~ "modified\">Modified Version</link> by various parties--for example, "
-#~ "statements of peer review or that the text has been approved by an "
-#~ "organization as the authoritative definition of a standard."
-#~ msgstr ""
-#~ "<quote>Oniritziak</quote> titulua duen atala gehi dezakezu, baldin eta "
-#~ "zure <link linkend=\"fdl-modified\">Bertsio aldatu</link>ari buruz "
-#~ "alderdiek emandako oniritziak soilik biltzen badira, eta ez beste ezer --"
-#~ "adibidez, adituek egindako ikuskatzea edo erakunde batek testua "
-#~ "estandartzat onartu duela, eta abar--."
-
-#~ msgid ""
-#~ "You may add a passage of up to five words as a <link linkend=\"fdl-cover-"
-#~ "texts\">Front-Cover Text</link>, and a passage of up to 25 words as a "
-#~ "<link linkend=\"fdl-cover-texts\">Back-Cover Text</link>, to the end of "
-#~ "the list of <link linkend=\"fdl-cover-texts\">Cover Texts</link> in the "
-#~ "<link linkend=\"fdl-modified\">Modified Version</link>. Only one passage "
-#~ "of Front-Cover Text and one of Back-Cover Text may be added by (or "
-#~ "through arrangements made by) any one entity. If the <link linkend=\"fdl-"
-#~ "document\">Document</link> already includes a cover text for the same "
-#~ "cover, previously added by you or by arrangement made by the same entity "
-#~ "you are acting on behalf of, you may not add another; but you may replace "
-#~ "the old one, on explicit permission from the previous publisher that "
-#~ "added the old one."
-#~ msgstr ""
-#~ "Gehienez bost hitz dituen pasartea gehi dezakezu <link linkend=\"fdl-"
-#~ "cover-texts\">Aurreko azaleko testu</link> gisa, eta gehienez 25 hitzeko "
-#~ "pasartea <link linkend=\"fdl-cover-texts\">Atzeko azaleko testu</link> "
-#~ "gisa <link linkend=\"fdl-modified\">Bertsio aldatu</link>aren <link "
-#~ "linkend=\"fdl-cover-texts\">Azaleko testu</link>en zerrendaren bukaeran. "
-#~ "Aurreko azaleko testu bakar bat eta Atzeko azaleko testu bat gehi daiteke "
-#~ "entitate baten bidez (edo entitate batek egindako egokitzapenen bidez). "
-#~ "Dagoeneko <link linkend=\"fdl-document\">Dokumentu</link>ak azaleko "
-#~ "testua baldin badauka azal berarentzat, aurretik zuk edo zu ordezkatzen "
-#~ "zaituen entitateak gehitutakoa, ezingo duzu beste testurik gehitu, baina "
-#~ "nahi izanez gero, lehendik dagoena ordeztu dezakezu, testu zaharra gehitu "
-#~ "zuen argitaratzailearen baimen esplizitua baldin baduzu."
-
-#~ msgid ""
-#~ "The author(s) and publisher(s) of the <link linkend=\"fdl-"
-#~ "document\">Document</link> do not by this License give permission to use "
-#~ "their names for publicity for or to assert or imply endorsement of any "
-#~ "<link linkend=\"fdl-modified\">Modified Version </link>."
-#~ msgstr ""
-#~ "Lizentzia honen bidez <link linkend=\"fdl-document\">Dokumentu</link>aren "
-#~ "autoreak (edo autoreek) eta argitaratzaileak (edo argitaratzaileek) ez "
-#~ "dute baimenik ematen haien izenak publizitatean erabiltzeko edo <link  "
-#~ "linkend=\"fdl-modified\">Bertsio aldatu</link>en oniritzia eragiteko edo "
-#~ "adierazteko"
-
-#~ msgid ""
-#~ "You may combine the <link linkend=\"fdl-document\">Document</link> with "
-#~ "other documents released under this License, under the terms defined in "
-#~ "<link linkend=\"fdl-section4\">section 4</link> above for modified "
-#~ "versions, provided that you include in the combination all of the <link "
-#~ "linkend=\"fdl-invariant\">Invariant Sections</link> of all of the "
-#~ "original documents, unmodified, and list them all as Invariant Sections "
-#~ "of your combined work in its license notice."
-#~ msgstr ""
-#~ "Lizentzia honen pean argitaratutako beste dokumentu batzuekin konbina "
-#~ "dezakezu <link linkend=\"fdl-document\">Dokumentua</link>, goian <link "
-#~ "linkend=\"fdl-section4\">4. atalean</link> biltzen diren baldintzak "
-#~ "betetzen badituzu eta bateratzean jatorrizko dokumentuen <link "
-#~ "linkend=\"fdl-invariant\">Atal aldaezin</link> guztiak sartzen badituzu "
-#~ "aldatu gabe eta guztiak Atal aldaezin gisa zerrendatuta zure lan "
-#~ "konbinatuaren lizentzia-oharrean."
-
-#~ msgid ""
-#~ "The combined work need only contain one copy of this License, and "
-#~ "multiple identical <link linkend=\"fdl-invariant\">Invariant Sections</"
-#~ "link> may be replaced with a single copy. If there are multiple Invariant "
-#~ "Sections with the same name but different contents, make the title of "
-#~ "each such section unique by adding at the end of it, in parentheses, the "
-#~ "name of the original author or publisher of that section if known, or "
-#~ "else a unique number. Make the same adjustment to the section titles in "
-#~ "the list of Invariant Sections in the license notice of the combined work."
-#~ msgstr ""
-#~ "Lan konbinatuak Lizentzia honen kopia bakarra baino ez du behar, eta "
-#~ "hainbat <link linkend=\"fdl-invariant\">Atal aldaezin</link> berdin "
-#~ "badaude, kopia bakarrarekin ordeztu daitezke. Izen bera baina eduki "
-#~ "ezberdina duten hainbat Atal aldaezin baldin badaude, atal bakoitzaren "
-#~ "titulua desberdindu eta titulu bakar bihur ezazu, bukaeran autorearen edo "
-#~ "argitaratzailearen izena jarriz parentesi artean, edo errepikatzen ez den "
-#~ "zenbaki bat. Egin ezazu egokitzapen bera Atal aldaezinen zerrendako atal-"
-#~ "tituluetan, lan konbinatuaren lizentzia-oharrean."
-
-#~ msgid ""
-#~ "In the combination, you must combine any sections entitled "
-#~ "<quote>History</quote> in the various original documents, forming one "
-#~ "section entitled <quote>History</quote>; likewise combine any sections "
-#~ "entitled <quote>Acknowledgements</quote>, and any sections entitled "
-#~ "<quote>Dedications</quote>. You must delete all sections entitled "
-#~ "<quote>Endorsements.</quote>"
-#~ msgstr ""
-#~ "Konbinazioan, jatorrizko dokumentuetan <quote>Historia</quote> titulua "
-#~ "duten atalak konbinatu behar dituzu, eta <quote>Historia</quote> "
-#~ "tituludun atal bakar bat osatu. Era berean, <quote>Eskertzak</quote> eta "
-#~ "<quote>Eskaintzak</quote> tituluak dituzten atal guztiak bateratu. "
-#~ "<quote>Oniritziak</quote> titulua duten sekzio guztiak, aldiz, ezabatu "
-#~ "egin behar dituzu."
-
-#~ msgid ""
-#~ "You may make a collection consisting of the <link linkend=\"fdl-"
-#~ "document\">Document</link> and other documents released under this "
-#~ "License, and replace the individual copies of this License in the various "
-#~ "documents with a single copy that is included in the collection, provided "
-#~ "that you follow the rules of this License for verbatim copying of each of "
-#~ "the documents in all other respects."
-#~ msgstr ""
-#~ "<link  linkend=\"fdl-document\">Dokumentu</link> honekin eta lizentzia "
-#~ "honekin argitaratutako beste dokumentu batzuekin bilduma bat osa "
-#~ "dezakezu, eta, dokumentu bakoitzarekin batera ematen den Lizentziaren "
-#~ "kopiaren ordez, Lizentzia bakarra eman dezakezu bilduma osoarentzat, "
-#~ "baldin eta dokumentu bakoitzaren kopia literalak egiteko lizentzia honek "
-#~ "ezartzen dituen baldintzak betetzen badituzu beste alderdi guztiei "
-#~ "dagokienez."
-
-#~ msgid ""
-#~ "A compilation of the <link linkend=\"fdl-document\">Document</link> or "
-#~ "its derivatives with other separate and independent documents or works, "
-#~ "in or on a volume of a storage or distribution medium, does not as a "
-#~ "whole count as a <link linkend=\"fdl-modified\">Modified Version</link> "
-#~ "of the Document, provided no compilation copyright is claimed for the "
-#~ "compilation. Such a compilation is called an <quote>aggregate</quote>, "
-#~ "and this License does not apply to the other self-contained works thus "
-#~ "compiled with the Document , on account of their being thus compiled, if "
-#~ "they are not themselves derivative works of the Document. If the <link "
-#~ "linkend=\"fdl-cover-texts\">Cover Text</link> requirement of <link "
-#~ "linkend=\"fdl-section3\">section 3</link> is applicable to these copies "
-#~ "of the Document, then if the Document is less than one quarter of the "
-#~ "entire aggregate, the Document's Cover Texts may be placed on covers that "
-#~ "surround only the Document within the aggregate. Otherwise they must "
-#~ "appear on covers around the whole aggregate."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-document\">Dokumentua</link> edo dokumentuaren "
-#~ "eratorriak beste dokumentu edo lan bereizi batzuekin batera elkartzea --"
-#~ "biltegi-bolumen batean edo banaketarako euskarri batean-- ez da "
-#~ "Dokumentuaren <link linkend=\"fdl-modified\">Bertsio aldatu</link>tzat "
-#~ "jotzen bere osotasunean, non eta ez den konpilazioarengatik konpilazio-"
-#~ "copyrightik eskatzen. Horrelako konpilazioei <quote>agregazio</quote> "
-#~ "esaten zaie, eta Lizentzia hau ez zaie aplikatuko Dokumentuarekin batera "
-#~ "konpilazioan sartutako gainerako lanei, konpilazioan sartu izanagatik "
-#~ "bakarrik, baldin eta ez badira Dokumentuaren lan eratorriak. <link "
-#~ "linkend=\"fdl-cover-texts\">Azaleko testu</link>ari dagokion <link "
-#~ "linkend=\"fdl-section3\">3. ataleko</link> betebeharra Dokumentuaren "
-#~ "kopia hauei aplikatzerik baldin badago, Dokumentua agregazioaren barnean "
-#~ "biltzen duten azaletan bakarrik jar daitezke Azaleko testuak Dokumentua "
-#~ "agregazio osoaren laurdena baino txikiagoa bada. Bestela, agregazio osoa "
-#~ "inguratzen duten azaletan jarri behar dira testu horiek."
-
-#~ msgid ""
-#~ "Translation is considered a kind of modification, so you may distribute "
-#~ "translations of the <link linkend=\"fdl-document\">Document</link> under "
-#~ "the terms of <link linkend=\"fdl-section4\">section 4</link>. Replacing "
-#~ "<link linkend=\"fdl-invariant\"> Invariant Sections</link> with "
-#~ "translations requires special permission from their copyright holders, "
-#~ "but you may include translations of some or all Invariant Sections in "
-#~ "addition to the original versions of these Invariant Sections. You may "
-#~ "include a translation of this License provided that you also include the "
-#~ "original English version of this License. In case of a disagreement "
-#~ "between the translation and the original English version of this License, "
-#~ "the original English version will prevail."
-#~ msgstr ""
-#~ "Itzulpena aldaketatzat jotzen da, eta, beraz, <link linkend=\"fdl-"
-#~ "document\">Dokumentu</link>aren itzulpenak <link linkend=\"fdl-"
-#~ "section4\">4. ataleko</link> baldintzen pean banatu ditzakezu. <link "
-#~ "linkend=\"fdl-invariant\"> Atal aldaezin</link>en ordez itzulpena "
-#~ "bakarrik jartzeko, copyright-jabeen baimena behar da, baina Atal aldaezin "
-#~ "batzuen edo guztien itzulpenak jar ditzakezu Atal aldaezin horien "
-#~ "jatorrizko bertsioekin batera. Lizentzia honen itzulpena ere jar "
-#~ "dezakezu, baldin eta ingelesezko jatorrizko bertsioa ere jartzen baduzu. "
-#~ "Lizentzia honen itzulpena eta jatorrizko ingelesezko bertsioa bat ez "
-#~ "badatoz, jatorrizko bertsioak balioko du."
-
-#~ msgid ""
-#~ "You may not copy, modify, sublicense, or distribute the <link "
-#~ "linkend=\"fdl-document\">Document</link> except as expressly provided for "
-#~ "under this License. Any other attempt to copy, modify, sublicense or "
-#~ "distribute the Document is void, and will automatically terminate your "
-#~ "rights under this License. However, parties who have received copies, or "
-#~ "rights, from you under this License will not have their licenses "
-#~ "terminated so long as such parties remain in full compliance."
-#~ msgstr ""
-#~ "Lizentzia honen baitan espresuki adierazitakoa betetzen ez bada, "
-#~ "debekatuta dago <link linkend=\"fdl-document\">Dokumentua</link> "
-#~ "kopiatzea, aldatzea, azpilizentziatzea edo banatzea. Dokumentua beste "
-#~ "edozein eratan kopiatu, aldatu, azpilizentziatu edo banatzeko saio oro "
-#~ "deuseza izango da, eta Lizentzia honek ematen dizkizun eskubideak "
-#~ "automatikoki kenduko zaizkizu. Dena den, Lizentzia honen pean zuregandik "
-#~ "kopiak edo eskubideak jaso dituztenei ez zaizkie lizentziak kenduko, "
-#~ "baldintza guztiak betetzen dituzten bitartean."
-
-#~ msgid ""
-#~ "The <ulink type=\"http\" url=\"http://www.gnu.org/fsf/fsf.html\">Free "
-#~ "Software Foundation</ulink> may publish new, revised versions of the GNU "
-#~ "Free Documentation License from time to time. Such new versions will be "
-#~ "similar in spirit to the present version, but may differ in detail to "
-#~ "address new problems or concerns. See <ulink type=\"http\" url=\"http://"
-#~ "www.gnu.org/copyleft\">http://www.gnu.org/copyleft/</ulink>."
-#~ msgstr ""
-#~ "<ulink type=\"http\" url=\"http://www.gnu.org/fsf/fsf.html\">Free "
-#~ "Software Foundation</ulink>ek GNU noizean behin Dokumentazio Librearen "
-#~ "Lizentziaren bertsio berrituak eta birmoldatuak argitaratuko ditu. "
-#~ "Bertsio berri horiek egungoaren antzekoak izango dira espirituz, baina, "
-#~ "arazo edo kezka berriei aurre egin beharko dietenez, litekeena da zehatz-"
-#~ "mehatz bat ez etortzea. Ikus <ulink type=\"http\" url=\"http://"
-#~ "www.gnu.org/copyleft\">http://www.gnu.org/copyleft/</ulink>."
-
-#~ msgid ""
-#~ "Each version of the License is given a distinguishing version number. If "
-#~ "the <link linkend=\"fdl-document\">Document</link> specifies that a "
-#~ "particular numbered version of this License <quote>or any later version</"
-#~ "quote> applies to it, you have the option of following the terms and "
-#~ "conditions either of that specified version or of any later version that "
-#~ "has been published (not as a draft) by the Free Software Foundation. If "
-#~ "the Document does not specify a version number of this License, you may "
-#~ "choose any version ever published (not as a draft) by the Free Software "
-#~ "Foundation."
-#~ msgstr ""
-#~ "Lizentziaren bertsio bakoitzak bertsio-zenbaki desberdindua dauka. <link "
-#~ "linkend=\"fdl-document\">Dokumentu</link>an zehazten bada Lizentzia honen "
-#~ "bertsio-zenbaki jakin bat <quote>edo bertsio berriago bat</quote> "
-#~ "dagokiola, zehaztutako bertsioko baldintzak edo Free Software Foundation-"
-#~ "ek argitaratutako (ez zirriborro gisako) bertsio berriago bateko "
-#~ "baldintzak betetzeko aukera izango duzu. Dokumentuak ez badu Lizentzia "
-#~ "honen bertsio-zenbakirik zehazten, Free Software Foundation-ek "
-#~ "argitaratutako bertsioetako edozein aukeratu dezakezu (baina ez "
-#~ "zirriborro gisa argitaratutakoa)."
-
-#~ msgid ""
-#~ "Permission is granted to copy, distribute and/or modify this document "
-#~ "under the terms of the GNU Free Documentation License, Version 1.1 or any "
-#~ "later version published by the Free Software Foundation; with the <link "
-#~ "linkend=\"fdl-invariant\">Invariant Sections</link> being LIST THEIR "
-#~ "TITLES, with the <link linkend=\"fdl-cover-texts\">Front-Cover Texts</"
-#~ "link> being LIST, and with the <link linkend=\"fdl-cover-texts\">Back-"
-#~ "Cover Texts</link> being LIST. A copy of the license is included in the "
-#~ "section entitled <quote>GNU Free Documentation License</quote>."
-#~ msgstr ""
-#~ "Baimena ematen da dokumentu hau kopiatu, banatu eta/edo aldatzeko Free "
-#~ "Software Foundation-ek argitaratutako GNU Dokumentazio Librearen "
-#~ "Lizentziaren 1.1. bertsioan edo berriago batean ezarritako baldintzak "
-#~ "betetzen badira; <link linkend=\"fdl-invariant\">Atal Aldaezin</link> "
-#~ "hauekin: ZERRENDATU TITULUAK, <link linkend=\"fdl-cover-texts\">Aurreko "
-#~ "azal</link>eko testu hauekin: IDATZI ZERRENDA, eta <link linkend=\"fdl-"
-#~ "cover-texts\">Atzeko azal</link>eko testu hauekin: IDATZI ZERRENDA. "
-#~ "Lizentziaren kopia bat aurkituko duzu <quote>GNU Dokumentazio Librearen "
-#~ "lizentzia</quote> atalean."
-
-#~ msgid ""
-#~ "If you have no <link linkend=\"fdl-invariant\">Invariant Sections</link>, "
-#~ "write <quote>with no Invariant Sections</quote> instead of saying which "
-#~ "ones are invariant. If you have no <link linkend=\"fdl-cover-"
-#~ "texts\">Front-Cover Texts</link>, write <quote>no Front-Cover Texts</"
-#~ "quote> instead of <quote>Front-Cover Texts being LIST</quote>; likewise "
-#~ "for <link linkend=\"fdl-cover-texts\">Back-Cover Texts</link>."
-#~ msgstr ""
-#~ "<link linkend=\"fdl-invariant\">Atal aldaezin</link>ik ez baduzu, idatzi "
-#~ "<quote>Atal aldaezinik gabe</quote> aldaezinak zein diren adierazi "
-#~ "beharrean. Ez baduzu <link linkend=\"fdl-cover-texts\">Aurreko azaleko "
-#~ "testu</link>rik, idatzi <quote>Aurreko azaleko testurik gabe</quote> "
-#~ "<quote>Aurreko azaleko testu hauekin: ZERRENDA</quote> jarri beharrean, "
-#~ "eta gauza bera <link linkend=\"fdl-cover-texts\">Atzeko azaleko testu</"
-#~ "link>ekin."
-
-#~ msgid ""
-#~ "If your document contains nontrivial examples of program code, we "
-#~ "recommend releasing these examples in parallel under your choice of free "
-#~ "software license, such as the <ulink type=\"http\" url=\"http://"
-#~ "www.gnu.org/copyleft/gpl.html\"> GNU General Public License</ulink>, to "
-#~ "permit their use in free software."
-#~ msgstr ""
-#~ "Zure dokumentuan programa-kodearen adibide ez-tribialik baldin badago, "
-#~ "adibide horiek paraleloan argitaratzea gomendatzen dizugu eta zeuk "
-#~ "aukeratu software librearen lizentzia eman nahi diezun, <ulink "
-#~ "type=\"http\"  url=\"http://www.gnu.org/copyleft/gpl.html\">GNU Lizentzia "
-#~ "Publiko Orokorra</ulink> lizentzian esaterako, software libre gisa erabil "
-#~ "ahal izan daitezen."
+msgstr "Zure dokumentuan programa-kodearen adibide ez-tribialik baldin badago, adibide horiek paraleloan argitaratzea gomendatzen dizugu eta zeuk aukeratu software librearen lizentzia eman nahi diezun, <_:ulink-1/> lizentzia esaterako, software libre gisa erabil ahal izan daitezen."
